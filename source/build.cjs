@@ -55,6 +55,7 @@ const head = (extra) => `<!doctype html>
 <head>
 <meta charset="utf-8">
 <title>V-CSDN</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23cf3e27%22%2F%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M4%206h6l6%2015%206-15h6l-9%2021h-6Z%22%2F%3E%3C%2Fsvg%3E">
 <meta name="description" content="V-CSDN 中文技术课程与参考资料。包含课程、项目原件、范例工程、C 固件仿真、模拟考试，以及私人、公共和企业知识库。">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${extra}</head>
