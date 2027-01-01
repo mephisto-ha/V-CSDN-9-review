@@ -1,0 +1,424 @@
+{
+ "at": "2027-01-01",
+ "sum": {
+  "方向": 30,
+  "课序位置": 665,
+  "独立条目": 623,
+  "跨位置复用": 35,
+  "项目课": 38,
+  "页签": 179,
+  "资料包": 22,
+  "资料包内文件": 233,
+  "普通课关联": 130,
+  "带定位关联": 41,
+  "图片引用": 1110,
+  "代码块": 7448,
+  "外部链接": 2618,
+  "已修正段落": 83,
+  "改写链接": 363
+ },
+ "items": [
+  {
+   "level": "提示",
+   "kind": "篇幅很短",
+   "at": "llm.4",
+   "text": "“编码器”模型 正文 248 字"
+  },
+  {
+   "level": "提示",
+   "kind": "篇幅很短",
+   "at": "llm.5",
+   "text": "“解码器”模型 正文 168 字"
+  },
+  {
+   "level": "提示",
+   "kind": "图片没有转换",
+   "at": "art.2",
+   "text": "![<span class=\"nt\">运行效果</span>](<span class=\"na\">docs/screenshot.png</span>)"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@case-method",
+   "text": "case-method"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@case-effects",
+   "text": "case-effects"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@prompt-recipes",
+   "text": "prompt-recipes"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-prompt",
+   "text": "k-prompt"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-context",
+   "text": "k-context"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-agent",
+   "text": "k-agent"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-eval",
+   "text": "k-eval"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-rag",
+   "text": "k-rag"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-request",
+   "text": "k-request"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-htmlcss",
+   "text": "k-htmlcss"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-js",
+   "text": "k-js"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-react",
+   "text": "k-react"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-nextjs",
+   "text": "k-nextjs"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-threejs",
+   "text": "k-threejs"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-api",
+   "text": "k-api"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-fastapi",
+   "text": "k-fastapi"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-db",
+   "text": "k-db"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-auth",
+   "text": "k-auth"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-cache",
+   "text": "k-cache"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-scope",
+   "text": "k-scope"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-git",
+   "text": "k-git"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-test",
+   "text": "k-test"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-deploy",
+   "text": "k-deploy"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-arch",
+   "text": "k-arch"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-observe",
+   "text": "k-observe"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-threat",
+   "text": "k-threat"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-websec",
+   "text": "k-websec"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-secrets",
+   "text": "k-secrets"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-access",
+   "text": "k-access"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-incident",
+   "text": "k-incident"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-circuit",
+   "text": "k-circuit"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-mcu",
+   "text": "k-mcu"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-pcb",
+   "text": "k-pcb"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-sensor",
+   "text": "k-sensor"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-mech",
+   "text": "k-mech"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-reliab",
+   "text": "k-reliab"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-mobile",
+   "text": "k-mobile"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-game",
+   "text": "k-game"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-data",
+   "text": "k-data"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-hierarchy",
+   "text": "k-hierarchy"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-type",
+   "text": "k-type"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-motion",
+   "text": "k-motion"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-a11y",
+   "text": "k-a11y"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-structure",
+   "text": "k-structure"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-sentence",
+   "text": "k-sentence"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-story",
+   "text": "k-story"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-explain",
+   "text": "k-explain"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-revise",
+   "text": "k-revise"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-form",
+   "text": "k-form"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-value",
+   "text": "k-value"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-color",
+   "text": "k-color"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-compose",
+   "text": "k-compose"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-taste",
+   "text": "k-taste"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-script",
+   "text": "k-script"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-shot",
+   "text": "k-shot"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-animate",
+   "text": "k-animate"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-pipeline",
+   "text": "k-pipeline"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-edit",
+   "text": "k-edit"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-question",
+   "text": "k-question"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-lit",
+   "text": "k-lit"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-design",
+   "text": "k-design"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-stats",
+   "text": "k-stats"
+  },
+  {
+   "level": "提示",
+   "kind": "没有列出来源",
+   "at": "@k-repro",
+   "text": "k-repro"
+  },
+  {
+   "level": "问题",
+   "kind": "没有锁定提交",
+   "at": "retail",
+   "text": "Daqing Chen / Online Retail 只标注 UCI · 2015"
+  }
+ ]
+}

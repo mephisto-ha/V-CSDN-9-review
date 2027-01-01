@@ -1,0 +1,160 @@
+# ai|AI 应用与智能体
+ask: 答错一次的代价多大，谁来兜底|凭什么判断这次改动变好了，有没有二十道固定考题|哪几步必须有人点头|每次调用花多少钱、等多久|数据能不能离开公司
+arch: 不用 AI 时，这类产品就是表单、规则和搜索。先把规则版做出来，当作对照。加上模型以后：接口层统一管密钥、限流和重试；检索和工具调用各自独立，能单独测；每次调用记录输入、输出、耗时、费用；固定考题每次改动都跑；写数据、花钱、发消息的动作一律先让人确认。
+- Claude Code|https://www.anthropic.com/claude-code|在终端里读代码、改代码、跑测试，关键动作先问你|工具调用循环、权限控制、上下文压缩、子智能体
+- Cursor|https://cursor.com|补全能猜到你下一处要改哪|编辑器改造、代码索引、小模型预测、差异应用
+- Perplexity|https://www.perplexity.ai|每句话后面跟着出处|检索、重排、引用对齐、流式输出
+- Gemini Notebook（原 NotebookLM）|https://notebooklm.google.com|只根据你给的资料回答，还能变成一段播客|长上下文、片段引用、多说话人语音
+- v0|https://v0.app|说一句话，得到能接着改的界面代码|组件库约束、代码沙箱、实时预览
+- Lovable|https://lovable.dev|不会写代码的人也能做出能登录的应用|代码生成、托管数据库、版本回退
+- Replit|https://replit.com|写、跑、部署在同一页|容器编排、多人编辑、智能体
+- ComfyUI|https://www.comfy.org|生图流程变成连线，能存、能分享、能复现|节点图执行、缓存、PyTorch、插件
+- Ollama|https://ollama.com|一条命令在自己电脑上跑模型|模型打包、量化、本地接口
+- LM Studio|https://lmstudio.ai|给本地模型配上好用的界面|桌面应用、模型检索、显存估算
+- Open WebUI|https://openwebui.com|自己搭一个带权限的聊天界面|Svelte、Python 后端、检索、多用户
+- Dify|https://dify.ai|拖拽搭出带知识库的应用|工作流引擎、向量检索、多模型网关
+- n8n|https://n8n.io|几百个服务连起来自动干活|节点编排、队列、凭证加密
+- LangGraph|https://www.langchain.com/langgraph|把智能体写成状态图，断了能接着跑|状态机、检查点、人工介入
+- Model Context Protocol|https://modelcontextprotocol.io|工具接一次，各家 AI 都能用|JSON-RPC、能力协商、授权
+- Granola|https://www.granola.ai|你随手记几个词，它把会议记录补全|本地录音、转写、结构化提示
+- vLLM|https://github.com/vllm-project/vllm|同一张卡能多服务几倍的人|分页注意力、连续批处理、CUDA
+- llama.cpp|https://github.com/ggml-org/llama.cpp|普通电脑也能跑大模型|C++、量化、SIMD、Metal
+- Hugging Face Spaces|https://huggingface.co/spaces|每个模型都配一个能点的小样|容器、Gradio、GPU 调度
+- Elicit|https://elicit.com|把一堆论文变成一张能点回原文的表|论文解析、信息抽取、证据定位
+- Whisper|https://github.com/openai/whisper|一个模型听懂近百种语言|编码器解码器、弱监督数据、时间戳
+- Langfuse|https://langfuse.com|看清每一步花了多少钱、错在哪|链路追踪、评测集、ClickHouse
+- Promptfoo|https://www.promptfoo.dev|提示词也能写单元测试|断言、对比矩阵、持续集成
+
+# ml|机器学习与 AI 系统
+ask: 最笨的办法能做到多少分|训练数据和真实使用时的数据像不像|指标涨了，用的人感觉得到吗|模型错的时候错在哪一类
+arch: 先写数据检查和一个简单基线。训练脚本只认配置文件，随机种子和数据版本写进日志。评估单独成一个程序，训练代码碰不到测试集。上线前把模型导出成固定格式，推理服务只做三件事：校验输入、推理、记录。
+- TensorFlow Playground|https://playground.tensorflow.org|拖几下就懂神经网络在折腾什么|TypeScript、手写小网络、实时绘图
+- AlphaFold 数据库|https://alphafold.ebi.ac.uk|两亿多个蛋白质结构，点开就能转|注意力网络、多序列比对、三维查看器
+- nanoGPT|https://github.com/karpathy/nanoGPT|几百行代码训练出能写字的模型|PyTorch、分布式训练、混合精度
+- micrograd|https://github.com/karpathy/micrograd|一百来行讲透反向传播|自动微分、计算图、拓扑排序
+- scikit-learn|https://scikit-learn.org|所有算法都是同样的两个动作：学习、预测|接口设计、Cython、文档示例
+- PyTorch|https://pytorch.org|写起来像普通 Python，梯度自动算|动态计算图、C++ 内核、即时编译
+- JAX|https://docs.jax.dev|求导、向量化、编译都是函数变换|函数式、XLA、自动向量化
+- Distill|https://distill.pub|论文里的图能动手玩|D3、交互叙事、网页排版
+- Segment Anything|https://segment-anything.com|点一下就把东西抠出来|图像编码器、提示解码器、浏览器推理
+- Stable Diffusion|https://github.com/CompVis/stable-diffusion|在压缩后的空间里去噪，家用显卡也能画|潜空间扩散、U-Net、文本编码
+- CLIP|https://github.com/openai/CLIP|图和文字放进同一个空间，像不像一量便知|对比学习、双塔、大规模图文对
+- Ultralytics YOLO|https://docs.ultralytics.com|几行代码做出能用的检测器|单阶段检测、数据增强、多端导出
+- XGBoost|https://xgboost.ai|表格数据比赛里的常胜将军|梯度提升树、稀疏感知、缓存优化
+- FlashAttention|https://github.com/Dao-AILab/flash-attention|答案不变，只改读写顺序就快很多|显存层级、分块、CUDA
+- DeepSpeed|https://www.deepspeed.ai|把装不下的模型拆到很多张卡上|参数切分、梯度累积、通信优化
+- Weights & Biases|https://wandb.ai|几百次实验排成一张能比的表|日志采集、时序存储、可视化
+- Gradio|https://www.gradio.app|几行代码给模型配一个网页|Python、Svelte、队列
+- Manim|https://www.manim.community|3Blue1Brown 的数学动画就是这样写出来的|Python、Cairo、LaTeX、时间线
+- 3Blue1Brown|https://www.3blue1brown.com|先给画面，再给公式|数学直觉、脚本、动画
+- LLM Visualization|https://bbycroft.net/llm|在三维里走进 GPT，看每个数怎么算|WebGL、逐层讲解、相机动画
+- Transformer Explainer|https://poloclub.github.io/transformer-explainer/|改一个字，看概率怎么变|浏览器推理、Svelte、D3
+- marimo|https://marimo.io|笔记本存成普通 Python，改一处自动重算|依赖图、响应式、WebAssembly
+- tinygrad|https://github.com/tinygrad/tinygrad|用很少的代码写出一个完整框架|惰性求值、算子融合、多后端
+
+# mobile|移动应用
+ask: 用户在什么场合掏出手机，有几秒|没网的时候还能用吗|要推送的话，哪一条是他真想收到的|单手够得着最常用的按钮吗
+arch: 本地数据库是界面的唯一数据来源，网络只负责同步。页面状态集中管理，导航可以由链接直接打开。图片和列表做缓存与回收。启动两秒内能操作。崩溃和卡顿从第一版就上报。
+- Duolingo|https://www.duolingo.com|连胜、红心、排行榜，让人舍不得断|游戏化、推送策略、A/B 测试、自适应题库
+- Flighty|https://flighty.com|航班信息做成机场大屏，延误常常比登机口先知道|实时数据源、灵动岛、推送、地图
+- Halide|https://halide.cam|有专业相机的手感，转盘会“咔哒”|相机接口、触感反馈、RAW
+- Procreate|https://procreate.com|画笔跟手，界面几乎消失|Metal、笔压预测、图层引擎
+- Telegram|https://telegram.org|用户极多，动画仍然顺滑|自研协议、增量同步、矢量动画
+- Shazam|https://www.shazam.com|按一下，几秒认出一首歌|音频指纹、哈希检索、后台录音
+- Strava|https://www.strava.com|把跑步变成可以比的“路段”|轨迹匹配、排行榜、社交信息流
+- Citymapper|https://citymapper.com|告诉你坐哪节车厢出站最近|公交数据清洗、路径规划、实时预测
+- Merlin Bird ID|https://merlin.allaboutbirds.org|举起手机，它告诉你谁在叫|声音分类、离线模型、众包数据
+- Pokémon GO|https://pokemongo.com|把真实街道变成游戏场|地理网格、增强现实、高并发活动
+- Headspace|https://www.headspace.com|用插画和呼吸节奏让人慢下来|动画、音频会话、订阅
+- Forest|https://www.forestapp.cc|不玩手机就长出一棵树|专注计时、前后台检测、激励
+- 微信小程序|https://developers.weixin.qq.com/miniprogram/dev/framework/|不用装，扫一下就到|双线程模型、离线包、权限沙箱
+- 抖音|https://www.douyin.com|打开就播，没有选择的负担|预加载、推荐、播放器调优
+- Lens Studio|https://ar.snap.com/lens-studio|普通人也能做一个会动的滤镜|人脸追踪、可视化编程、模型压缩
+- 滴答清单|https://dida365.com|打一句话，时间自己填好|自然语言解析、跨端同步、小组件
+- (Not Boring) 系列|https://notbor.ing|天气、计算器也能像玩具|三维渲染、声音、触感
+- Overcast|https://overcast.fm|把播客里的停顿剪短，几乎听不出来|音频处理、原生 Swift、后台下载
+- Google 地图|https://www.google.com/maps|无数人的行程汇成实时路况|矢量瓦片、路网、众包速度
+- Lottie|https://airbnb.io/lottie/|设计师做的动画直接上线，不用重写|矢量动画格式、跨平台渲染
+- Expo|https://expo.dev|改完代码，扫码就在手机上看到|React Native、热更新、云构建
+- 小宇宙|https://www.xiaoyuzhoufm.com|评论挂在时间点上，听到哪儿看到哪儿|音频播放、时间轴评论、推荐
+
+# hw|硬件与物联网
+ask: 供电从哪来，要撑多久|断网、断电、重启之后会怎样|现场坏了怎么升级，谁去换|哪个动作出错会伤到人或者烧东西
+arch: 固件分三层：引脚和外设、设备逻辑、通信。主循环不许长时间等待，时间靠定时器。关键输出上电先置于安全状态，加看门狗。设备端自己能完成最基本的动作，云端只负责汇总和远程设置。升级要能回退。
+- Arduino|https://www.arduino.cc|接上线，十分钟亮灯|AVR、引导程序、核心库、简化工具链
+- ESP32|https://www.espressif.com/en/products/socs/esp32|很便宜就有 Wi-Fi 和蓝牙|双核、FreeRTOS、射频、低功耗
+- Raspberry Pi Pico|https://www.raspberrypi.com/products/raspberry-pi-pico/|自带可编程引脚，用软件造出新接口|PIO 状态机、双核、拖拽烧录
+- Flipper Zero|https://flipperzero.one|长得像玩具的多功能无线工具|STM32、射频、红外、自研系统
+- OP-1|https://teenage.engineering/products/op-1|一台键盘里装下录音棚，每个旋钮都有性格|音频处理、屏幕图形、精密外壳
+- Framework 笔记本|https://frame.work|每个零件都能自己换|模块接口、公差、公开图纸
+- QMK|https://qmk.fm|键盘每个键都由你定|C、矩阵扫描、分层映射
+- Prusa|https://www.prusa3d.com|用自己打印的零件造打印机|步进控制、热床调平、开源硬件
+- Bambu Lab|https://bambulab.com|把 3D 打印机做成了家电|自动调平、多色、运动补偿、云端
+- Playdate|https://play.date|掌机侧面加了一个摇把，逼出新玩法|低功耗屏、C 和 Lua 开发包
+- Home Assistant|https://www.home-assistant.io|几千种设备放进一个家|Python、状态总线、自动化、本地优先
+- ESPHome|https://esphome.io|写几行配置，就有一个传感器|代码生成、YAML、空中升级
+- Meshtastic|https://meshtastic.org|没有手机信号也能发消息|LoRa、自组网、加密
+- KiCad|https://www.kicad.org|免费画电路板，还能看三维|C++、规则检查、交互布线
+- Wokwi|https://wokwi.com|不买零件，先在网页里试|浏览器内芯片仿真、元件库
+- PX4|https://px4.io|开源的无人机飞控|状态估计、PID、实时系统、仿真
+- M5Stack|https://m5stack.com|像积木一样摞起来就是成品|ESP32、标准接口、外壳
+- AirTag|https://www.apple.com/airtag/|借陌生人的手机帮你找钥匙|超宽带、轮换密钥、众包定位
+- reMarkable|https://remarkable.com|写起来像纸|电子墨水、低延迟笔迹、Linux
+- ODrive|https://odriverobotics.com|便宜电机也能精确定位|磁场定向控制、编码器、双环
+- Crazyflie|https://www.bitcraze.io|手掌大的开源无人机，常被拿来做研究|STM32、姿态估计、无线协议
+- OpenMV|https://openmv.io|几行 Python 让单片机看得见|机器视觉、MicroPython、Cortex-M
+- Adafruit Learn|https://learn.adafruit.com|几乎每个零件都有一篇照着做的教程|CircuitPython、开源库
+
+# game|游戏
+ask: 玩家每一秒在做什么动作|他输了，会怪自己还是怪你|第十次玩和第一次有什么不同|去掉哪一样，它就不好玩了
+arch: 先用方块做出一个能玩一分钟的版本。规则写成数据表，逻辑和表现分开，时间步长固定。输入、规则、画面、声音四块互不直接调用，用事件连接。存档带版本号。单位一多就用对象池。
+- Celeste|https://www.celestegame.com|跳晚几帧也算你跳到，难却不气人|宽限时间、输入缓存、房间式关卡
+- Hollow Knight|https://www.hollowknight.com|一张地图慢慢连起来，迷路也是乐趣|二维物理、状态机、手绘动画
+- Baba Is You|https://hempuli.com/baba/|规则写在地上，推开就改了规则|规则解析器、网格逻辑、撤销栈
+- Into the Breach|https://subsetgames.com/itb.html|敌人下一步全告诉你，难在怎么选|完美信息、回合制、小棋盘
+- Slay the Spire|https://www.megacrit.com|每局的牌都不一样，却总能配出套路|卡牌数据化、随机种子、数值表
+- Balatro|https://www.playbalatro.com|把扑克牌打出爆炸的倍率|LÖVE、Lua、数值滚雪球、声音反馈
+- Vampire Survivors|https://poncle.games|只管走路，武器自己打，停不下来|对象池、大量单位、升级曲线
+- Return of the Obra Dinn|https://obradinn.com|黑白两色，靠一块怀表查清一船人的下落|抖动着色器、推理验证、静止场景
+- Outer Wilds|https://www.mobiusdigitalgames.com/outer-wilds.html|唯一的成长是你知道了什么|球形重力、时间循环、状态重置
+- Papers, Please|https://papersplea.se|盖章这么无聊的动作，逼人做选择|界面即玩法、规则逐日增加
+- Factorio|https://www.factorio.com|海量零件同时在动也不卡|C++、确定性同步、更新分组
+- Dwarf Fortress|https://www.bay12games.com/dwarves/|每个小人都有记忆和脾气，故事自己长出来|过程生成、属性模拟、事件日志
+- Noita|https://noitagame.com|每一个像素都会烧、会流、会炸|落沙模拟、多线程、刚体
+- Teardown|https://teardowngame.com|几乎什么都能砸，路要自己开|体素、光线追踪、破坏物理
+- Superhot|https://superhotgame.com|你动，时间才动|时间缩放、极简美术
+- Portal|https://www.thinkwithportals.com|教学藏在关卡里，不靠说明书|渲染到贴图、动量保持、测试室
+- 风之旅人|https://thatgamecompany.com/journey/|不说一句话，也会想念同行的陌生人|匿名联机、沙地着色器、音乐跟随
+- 纪念碑谷|https://www.monumentvalleygame.com|视错觉变成能走的路|正交相机、路径图、机关
+- Hades|https://www.supergiantgames.com/games/hades/|死了也推进剧情|条件对白库、手感、路线选择
+- 极乐迪斯科|https://discoelysium.com|脑子里的声音会跟你吵架|对白图、技能检定、变量追踪
+- 黑神话：悟空|https://heishenhua.com|把真实的庙宇和塑像放进游戏|虚幻引擎、实景扫描、动作系统
+- Wordle|https://www.nytimes.com/games/wordle|一天只有一题，结果能不剧透地分享|每日种子、本地存储、分享格式
+- 2048|https://play2048.co|四个方向键，规则一秒懂|网格合并、动画、局面判断
+
+# film|动画与影像
+ask: 观众看完能复述的是哪一个画面|哪几个镜头值得花掉一半预算|静止的时候好不好看|关掉声音能懂几成
+arch: 不用 AI 的流程是：剧本、分镜、动态分镜（配临时声音）、角色与场景设定、布局、关键张、中间张、上色、合成、声音、剪辑。动态分镜定稿之前不做任何精细画面。每个镜头一个编号，从头用到尾。
+- 小蝌蚪找妈妈（1960）|https://en.wikipedia.org/wiki/Where_is_Mama|让水墨动起来，角色没有轮廓线|水墨分层、多次曝光、逐张绘制
+- 大闹天宫（1961、1964）|https://en.wikipedia.org/wiki/Havoc_in_Heaven|动作踩着锣鼓点，造型从京剧来|戏曲节奏、关键张设计、赛璐珞
+- 山水情（1988）|https://en.wikipedia.org/wiki/Feeling_from_Mountain_and_Water|没有对白，留白占了大半画面|水墨动画、现场作画、古琴
+- 三个和尚（1980）|https://en.wikipedia.org/wiki/Three_Monks_(film)|一句俗话撑起一部片，背景几乎是空的|极简场景、动作设计、音乐先行
+- 蜘蛛侠：平行宇宙（2018）|https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse|用不同的帧率表现生疏和熟练|三维动画、漫画网点着色、混合帧率
+- 克劳斯（2019）|https://en.wikipedia.org/wiki/Klaus_(film)|手绘角色有了立体的光影|二维动画、追踪打光工具、体积阴影
+- 双城之战（2021）|https://en.wikipedia.org/wiki/Arcane_(TV_series)|三维的骨架，油画的皮|手绘贴图、三维动画、手绘特效
+- 穿靴子的猫 2（2022）|https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish|打斗时降帧，像在翻绘本|可变帧率、笔触着色器
+- 千与千寻（2001）|https://en.wikipedia.org/wiki/Spirited_Away|角色会发呆，会慢慢把鞋穿好|布局、手绘背景、生活动作观察
+- 阿基拉（1988）|https://en.wikipedia.org/wiki/Akira_(1988_film)|先录对白再画口型，夜景配了三百多种颜色|先期录音、大量原画、调色
+- 你的名字（2016）|https://en.wikipedia.org/wiki/Your_Name|把真实的光画得比真实更亮|实景取材、合成、光线分层
+- 故事中的故事（1979）|https://en.wikipedia.org/wiki/Tale_of_Tales_(1979_film)|几层玻璃板摆出了雾和记忆|剪纸、多层玻璃、逐帧拍摄
+- 种树的人（1987）|https://en.wikipedia.org/wiki/The_Man_Who_Planted_Trees_(film)|整部片子像一支蜡笔从没停过|彩铅、磨砂片、溶接转场
+- 了不起的狐狸爸爸（2009）|https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)|画面对称得像舞台|定格、木偶骨架、固定机位
+- 久保与二弦琴（2016）|https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings|打印出大量表情脸，一张张换|定格、3D 打印表情、绿幕合成
+- 纸人（2012）|https://en.wikipedia.org/wiki/Paperman|铅笔线长在三维模型上|线条追踪、三维加二维
+- 明日世界（2015）|https://en.wikipedia.org/wiki/World_of_Tomorrow_(film)|火柴人讲透了记忆和死亡|极简造型、录音素材、个人制作
+- 猫猫的奇幻漂流（2024）|https://en.wikipedia.org/wiki/Flow_(2024_film)|没有台词，用免费的 Blender 做出拿奥斯卡的长片|Blender、实时渲染、长镜头
+- 1917（2019）|https://en.wikipedia.org/wiki/1917_(2019_film)|看上去一镜到底，观众喘不过气|隐藏剪接、走位排练、稳定器
+- 疯狂的麦克斯 4（2015）|https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road|重点总在画面中央，剪得再快也看得懂|分镜先行、中心构图、实拍特技
+- 寄生虫（2019）|https://en.wikipedia.org/wiki/Parasite_(2019_film)|上楼下楼就是阶级|场景设计、分镜、空间调度
+- 公民凯恩（1941）|https://en.wikipedia.org/wiki/Citizen_Kane|前后都清楚，让观众自己选看哪儿|深焦、低机位、长镜头
+- 花样年华（2000）|https://en.wikipedia.org/wiki/In_the_Mood_for_Love|隔着门框偷看，话都没说出口|遮挡构图、慢动作、重复音乐

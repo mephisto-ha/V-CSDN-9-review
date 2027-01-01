@@ -1,0 +1,44 @@
+# V-CSDN
+
+> 中文技术课程与项目原件。下面每个方向的目录都指向 Markdown 正文，正文开头写明来源、许可和课号。
+
+引用时请保留来源与许可，并给出课号链接，例如 https://mephisto-ha.github.io/V-CSDN-9-review/#l-eng.18 。课程来自多个开放教程，版本可能落后于官方文档，涉及具体版本时请再核对原始来源。项目课提供查阅顺序、版本、源码位置与站内文件数据。交互操作请打开网页。
+
+机器可读索引：[ai/index.json](ai/index.json)
+
+## 方向
+
+- [C 语言](ai/c.md)：编译工具、语法、指针与多文件项目
+- [C++](ai/cpp.md)：面向对象、模板和标准库
+- [Python](ai/python.md)：模块组织、数据分析与科学计算
+- [JavaScript](ai/js.md)：语言特性、DOM 操作与异步处理
+- [TypeScript](ai/ts.md)：类型标注、泛型与工程配置
+- [Rust](ai/rust.md)：所有权、借用与内存管理
+- [Java](ai/java.md)：JDK、容器、并发与虚拟机
+- [Linux 与命令行](ai/linux.md)：命令行、文件系统与进程管理
+- [网络安全](ai/sec.md)：系统防护、网络基础与访问控制
+- [网页开发](ai/webdev.md)：HTML、CSS、脚本与应用案例
+- [数据库](ai/db.md)：查询、索引、事务与锁
+- [单片机与物联网](ai/hw.md)：开发板、接线、固件与通信
+- [机器学习](ai/ml.md)：回归、分类、聚类与强化学习
+- [AI 应用与智能体](ai/aiapp.md)：提示词、上下文、工具调用、检索、评估、安全
+- [动画](ai/anim.md)：镜头设计、关键帧与骨骼动画
+- [游戏开发](ai/game.md)：游戏机制、玩家决策与 Godot 工程
+- [写作与绘画](ai/art.md)：叙事视角、画面构成、视觉层级与作品分析
+- [软件工程](ai/eng.md)：版本管理、测试、架构、部署、立项
+- [计算机基础](ai/csbase.md)：数据结构、计算机组成原理、操作系统与网络
+- [科研](ai/research.md)：实验设计、统计推断与论文分析
+- [求职](ai/career.md)：工作交付、岗位要求与项目资料
+- [商业与运营](ai/biz.md)：客户分群、收入分析与运营流程
+- [人工智能数学基础](ai/mathai.md)：线性代数、微积分、概率与优化
+- [深度学习与 PyTorch](ai/dl.md)：从线性回归到卷积、循环、注意力和 Transformer
+- [大语言模型](ai/llm.md)：模型训练、微调、推理与智能体
+- [AI 系统（MLSys）](ai/mlsys.md)：芯片、框架、分布式训练与推理加速
+- [Python 后端与爬虫](ai/pyweb.md)：Django、FastAPI 与网页采集
+- [APP 开发与上架](ai/app.md)：Flutter、鸿蒙原生应用与发布流程
+- [Unity 游戏引擎](ai/unity.md)：场景组织、脚本与运行时交互
+- [Unreal Engine（UE5）](ai/ue.md)：关卡、输入、材质与蓝图
+
+## 登录后的资料
+
+私人、公共和企业知识库不在这里。GitHub Pages 未启用云端服务。

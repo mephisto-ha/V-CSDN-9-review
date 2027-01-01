@@ -1,0 +1,7 @@
+# 白名单：只有下面这些会上传到 Cloudflare，其余文件（源码、密钥、离线包）一律不传
+/*
+!/index.html
+!/llms.txt
+!/web
+!/assets
+!/ai

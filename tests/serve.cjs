@@ -1,0 +1,7 @@
+// 模拟 GitHub Pages：/V-CSDN/ 子路径、gzip、max-age=600
+const http=require('http'),fs=require('fs'),path=require('path'),zlib=require('zlib');
+const T={html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css',json:'application/json',avif:'image/avif',webp:'image/webp',jpg:'image/jpeg',png:'image/png',svg:'image/svg+xml',mp4:'video/mp4',md:'text/markdown; charset=utf-8',txt:'text/plain; charset=utf-8',zip:'application/zip',gif:'image/gif'};
+module.exports=(root,port,prefix='/V-CSDN/')=>new Promise(ok=>{const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);if(!p.startsWith(prefix)){r.writeHead(404);return r.end('nf')}p=p.slice(prefix.length)||'index.html';const f=path.join(root,p);if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404,{'content-type':'text/html'});return r.end('not found')}
+ const e=f.split('.').pop(),b=fs.readFileSync(f),h={'content-type':T[e]||'application/octet-stream','cache-control':'max-age=600','accept-ranges':'bytes'};
+ const rg=/bytes=(\d+)-(\d*)/.exec(q.headers.range||'');if(rg){const a=+rg[1],z=rg[2]?+rg[2]:b.length-1;r.writeHead(206,{...h,'content-range':`bytes ${a}-${z}/${b.length}`,'content-length':z-a+1});return r.end(b.subarray(a,z+1))}
+ if(/html|javascript|css|json|svg|markdown|plain/.test(h['content-type'])){const g=zlib.gzipSync(b);r.writeHead(200,{...h,'content-encoding':'gzip','content-length':g.length});r.end(g)}else{r.writeHead(200,{...h,'content-length':b.length});r.end(b)}});s.listen(port,'127.0.0.1',()=>ok(s))});

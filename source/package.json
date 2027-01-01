@@ -1,0 +1,6 @@
+{
+  "name": "v-csdn-offline",
+  "private": true,
+  "scripts": { "build": "node build.cjs" },
+  "dependencies": { "esbuild": "0.28.2" }
+}

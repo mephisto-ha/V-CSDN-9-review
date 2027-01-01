@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>台灯拆解</title>
+    <style>body{margin:0;font-family:sans-serif}#stage{height:70vh}#panel{padding:16px}button[aria-pressed=true]{background:#1a66d6;color:#fff}</style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <!-- 画布里的内容键盘和读屏软件都用不了，所以旁边放一组普通按钮做同样的事 -->
+    <div id="panel">
+      <label>拆开程度 <input id="open" type="range" min="0" max="1" step="0.01" value="0" /></label>
+      <div id="parts" role="group" aria-label="零件"></div>
+      <p id="info" aria-live="polite">点零件或按钮，看它的作用。</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

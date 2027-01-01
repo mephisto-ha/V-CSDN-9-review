@@ -1,0 +1,16 @@
+{
+  "name": "v-csdn-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply v-csdn --local -c ../wrangler.jsonc && wrangler dev -c ../wrangler.jsonc",
+    "db": "wrangler d1 migrations apply v-csdn --remote -c ../wrangler.jsonc",
+    "deploy": "wrangler deploy -c ../wrangler.jsonc",
+    "test": "node --test --test-concurrency=1 test/server.test.js test/mcp.test.js"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "wrangler": "^4.0.0"
+  }
+}

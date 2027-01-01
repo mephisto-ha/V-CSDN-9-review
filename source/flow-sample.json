@@ -1,0 +1,151 @@
+{
+ "at": "2027-01-01",
+ "run": {
+  "name": "客服答复草稿",
+  "status": "done",
+  "steps": [
+   {
+    "type": "search",
+    "name": "查规则"
+   },
+   {
+    "type": "draft",
+    "name": "套用模板"
+   },
+   {
+    "type": "check",
+    "name": "核对答复"
+   },
+   {
+    "type": "approve",
+    "name": "主管审批"
+   },
+   {
+    "type": "write",
+    "name": "归档"
+   }
+  ],
+  "inputs": [
+   {
+    "key": "q",
+    "label": "客户的问题",
+    "long": false,
+    "optional": false
+   }
+  ],
+  "input": {
+   "q": "付款了还没发货，能全额退款吗"
+  }
+ },
+ "log": [
+  {
+   "step": 0,
+   "type": "search",
+   "status": "done",
+   "actor": null,
+   "note": "找到 1 处依据",
+   "detail": {
+    "query": "付款了还没发货，能全额退款吗",
+    "hits": [
+     {
+      "doc": "474mincws6zfnr",
+      "version": 1,
+      "title": "退款规则（示例）",
+      "space": "全员资料",
+      "space_id": "nxd56v7qrxcw7r",
+      "heading": "退款规则 › 申请条件",
+      "from": 3,
+      "to": 5,
+      "source": {},
+      "cover": 0.63,
+      "text": "## 申请条件\n\n付款后、发货前的订单可以全额退款。已发货的订单走退货流程。"
+     }
+    ]
+   },
+   "ms": 3,
+   "created": 1798769464703
+  },
+  {
+   "step": 1,
+   "type": "draft",
+   "status": "done",
+   "actor": "固定模板",
+   "note": "起草 115 字",
+   "detail": {
+    "text": "您好，关于“付款了还没发货，能全额退款吗”：\n\n（答复正文）\n\n依据：\n\n[1] 《退款规则（示例）》第 1 版 退款规则 › 申请条件 第 3–5 行\n## 申请条件\n\n付款后、发货前的订单可以全额退款。已发货的订单走退货流程。",
+    "usage": null
+   },
+   "ms": 0,
+   "created": 1798769464704
+  },
+  {
+   "step": 2,
+   "type": "check",
+   "status": "warn",
+   "actor": "程序",
+   "note": "1 处未通过",
+   "detail": {
+    "rows": [
+     {
+      "rule": "必须包含",
+      "ok": true,
+      "text": "您好",
+      "why": ""
+     },
+     {
+      "rule": "不能出现",
+      "ok": false,
+      "text": "（答复正文）",
+      "why": "文稿里出现了"
+     },
+     {
+      "rule": "不能出现",
+      "ok": true,
+      "text": "保证到账",
+      "why": ""
+     }
+    ]
+   },
+   "ms": 0,
+   "created": 1798769464706
+  },
+  {
+   "step": 3,
+   "type": "approve",
+   "status": "waiting",
+   "actor": null,
+   "note": "等待企业管理员审批",
+   "detail": {},
+   "ms": 0,
+   "created": 1798769464708
+  },
+  {
+   "step": 3,
+   "type": "approve",
+   "status": "approved",
+   "actor": "林主管",
+   "note": "补上正文，引用保留",
+   "detail": {
+    "before": "您好，关于“付款了还没发货，能全额退款吗”：\n\n（答复正文）\n\n依据：\n\n[1] 《退款规则（示例）》第 1 版 退款规则 › 申请条件 第 3–5 行\n## 申请条件\n\n付款后、发货前的订单可以全额退款。已发货的订单走退货流程。",
+    "after": "您好，关于“付款了还没发货，能全额退款吗”：\n\n您的订单还没有发货，可以全额退款。请在订单详情里点“申请退款”，我们会在 24 小时内处理。\n\n依据：\n\n[1] 《退款规则（示例）》第 1 版 退款规则 › 申请条件 第 3–5 行\n## 申请条件\n\n付款后、发货前的订单可以全额退款。已发货的订单走退货流程。"
+   },
+   "ms": 0,
+   "created": 1798769464734
+  },
+  {
+   "step": 4,
+   "type": "write",
+   "status": "done",
+   "actor": "程序",
+   "note": "新建《答复 付款了还没发货，能全额退款吗》",
+   "detail": {
+    "doc": "j9jtu7gh72a7ih",
+    "version": 1,
+    "before": 0,
+    "title": "答复 付款了还没发货，能全额退款吗"
+   },
+   "ms": 2,
+   "created": 1798769464738
+  }
+ ]
+}

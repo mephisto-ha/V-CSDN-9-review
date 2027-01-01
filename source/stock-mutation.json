@@ -1,0 +1,46 @@
+{
+ "at": "2027-01-01",
+ "engine": "SQLite 3.54.1",
+ "sql": {
+  "addStock": "update litemall_goods_product set number = number + :num, update_time = datetime('now') where id = :id",
+  "reduceStock": "update litemall_goods_product set number = number - :num, update_time = datetime('now') where id = :id and number >= :num"
+ },
+ "rows": [
+  {
+   "name": "原始语句",
+   "original": [],
+   "strict": []
+  },
+  {
+   "name": "加库存写成减",
+   "original": [],
+   "strict": [
+    "加 10 后商品 1：应为 100，实际 80"
+   ]
+  },
+  {
+   "name": "加库存漏了条件，所有商品都加",
+   "original": [],
+   "strict": [
+    "加库存不影响商品 2：应为 7，实际 17",
+    "商品不存在时影响行数：应为 0，实际 2"
+   ]
+  },
+  {
+   "name": "加库存固定加 1",
+   "original": [],
+   "strict": [
+    "加 10 后商品 1：应为 100，实际 91"
+   ]
+  },
+  {
+   "name": "减库存去掉余量检查，可以减成负数",
+   "original": [],
+   "strict": [
+    "库存不足时影响行数：应为 0，实际 1",
+    "库存不足时余量不变：应为 7，实际 -1",
+    "加库存不影响商品 2：应为 7，实际 -1"
+   ]
+  }
+ ]
+}

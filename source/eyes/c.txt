@@ -1,0 +1,130 @@
+# graphic|平面与品牌
+ask: 五米外第一眼该看到什么|去掉名字，还认得出是谁家的吗|这套东西一年后别人能接着做吗|印出来、缩小、单色时还成立吗
+arch: 不用 AI 的流程是：调研、关键词、手绘草图、黑白标志、矢量定稿、字体和配色、应用样张、规范手册。交付的核心不是一张图，是一套别人照着能继续做的规则：网格、字号表、色值、留白、错误示范。
+- Pentagram 案例库|https://www.pentagram.com/work|合伙人各自接单，大量完整案例公开|品牌系统、字体定制、多媒介应用
+- The Public Theater|https://www.pentagram.com/work/the-public-theater|粗字挤满画面，在纽约街头一眼认出|粗细对比字体、海报系统
+- Experimental Jetset|https://www.experimentaljetset.nl|只靠一两款字体也能做出很多花样|网格、文字编排、材料
+- 纽约地铁图的演变|https://en.wikipedia.org/wiki/New_York_City_Subway_map|把弯曲的线路拉直，好看和好找吵了几十年|信息取舍、色彩编码、网格
+- 伦敦地铁图|https://en.wikipedia.org/wiki/Tube_map|放弃真实距离，换来好找|拓扑图、色彩编码
+- Lance Wyman|https://lancewyman.com|1968 年墨西哥奥运，同心线条从标志画到整座城市|图形系统、导视、图标
+- Otl Aicher|https://en.wikipedia.org/wiki/Otl_Aicher|1972 年慕尼黑奥运的小人图标，全世界都看得懂|网格、图标系统、色彩规则
+- Standards Manual|https://standardsmanual.com|重印了 NASA 等机构的规范手册，看一本手册怎样管住样子|规范手册、标志网格
+- 无印良品|https://www.muji.com|东西上没有标志，也一眼认得出|材料、留白、文案
+- 原研哉|https://www.ndc.co.jp/hara/|把“空”当成材料来用|纸张、版式、触感
+- Fonts In Use|https://fontsinuse.com|看字体在真实世界里怎么用|案例库、标签
+- Letterform Archive|https://letterformarchive.org|大量字体设计原件能放大细看|高清扫描、数字馆藏
+- eMuseum 苏黎世|https://www.emuseum.ch|瑞士海报的大库，按年代和设计师翻|数字馆藏、检索
+- Brand New|https://www.underconsideration.com/brandnew/|每次大公司换标志都有人点评得失|前后对比、评论
+- It’s Nice That|https://www.itsnicethat.com|看年轻设计师现在在做什么|选题、作品访谈
+- Behance|https://www.behance.net|能翻到完整的过程稿|作品集、项目页
+- Canva|https://www.canva.com|让不会设计的人也不会做得太难看|模板、约束编辑、素材授权
+- Spotify 年度总结|https://www.spotify.com/wrapped/|把你一年的数据做成想转发的海报|数据聚合、模板渲染、分享图
+- Google Doodles|https://doodles.google|标志天天换，还能玩|插画、网页小游戏、地区化
+- 企鹅出版社封面|https://en.wikipedia.org/wiki/Penguin_Books|三条色块的版式，几十年不过时|版式模板、色彩分类
+- Olly Moss|https://ollymoss.com|一张海报里藏两个画面|负形、剪影、有限用色
+- 思源黑体|https://github.com/adobe-fonts/source-han-sans|一套字体覆盖中日韩，可以免费商用|字形设计、OpenType、地区变体
+
+# viz|数据可视化与交互叙事
+ask: 看图的人要做一个什么决定|只能留一个数字，留哪个|读者需要自己动手吗，还是看一眼就够|数据从哪来，出处写在哪
+arch: 数据先整理成一张干净的长表，附出处和更新时间。静态图能讲清的不做交互。做交互时把数据、比例尺、图形、事件四层分开。大量点用 Canvas 或 WebGL，少量用 SVG。每张图都有一句结论当标题，并提供文字说明。
+- Gapminder|https://www.gapminder.org/tools/|两百年的国家变化，按一下播放键就懂|气泡图、时间轴、公开数据
+- Our World in Data|https://ourworldindata.org|每张图都能下载数据，出处写得清楚|数据管线、图表组件、内容编辑
+- earth.nullschool|https://earth.nullschool.net|全球的风就在眼前流动|气象数据、粒子流场、WebGL
+- Windy|https://www.windy.com|几十种气象图层随手切换|瓦片、栅格解码、WebGL
+- Flightradar24|https://www.flightradar24.com|看见此刻天上的飞机|信号接收网、实时推送、地图
+- Kepler.gl|https://kepler.gl|把大量坐标点拖进去就是地图|deck.gl、GPU 聚合、React
+- Observable Plot|https://observablehq.com/plot/|一行代码一张图，默认就好看|图形语法、SVG
+- D3|https://d3js.org|数据和图形绑在一起，想画什么都行|SVG、比例尺、数据绑定
+- Vega-Lite|https://vega.github.io/vega-lite/|用一段 JSON 描述一张图|声明式语法、编译到底层
+- ECharts|https://echarts.apache.org|中文世界最常用的图表库，写配置就出图|Canvas、SVG、按需加载
+- Datawrapper|https://www.datawrapper.de|记者几分钟就能做出规范的图|模板、嵌入、可访问性
+- Flourish|https://flourish.studio|会动的图表，不用写代码|模板、动画、故事模式
+- Reuters Graphics|https://www.reuters.com/graphics/|把复杂新闻讲成一张能滚的图|三维建模、滚动叙事、事实核查
+- R2D3|https://www.r2d3.us|往下滚着滚着，就看懂了决策树|D3、滚动触发、分步动画
+- Information is Beautiful|https://informationisbeautiful.net|把冷数据做成想收藏的图|选题、版式、数据整理
+- Nadieh Bremer|https://www.visualcinnamon.com|图像花一样好看，却读得出数|D3、Canvas、图案设计
+- Every Noise at Once|https://everynoise.com|几千种音乐流派摊成一张能听的图|降维、音频试听、静态页
+- OpenStreetMap|https://www.openstreetmap.org|普通人一起画出的世界地图|众包编辑、矢量数据、瓦片渲染
+- Mapbox|https://www.mapbox.com|地图上每一条线都能改样子|矢量瓦片、WebGL、样式规范
+- Tableau Public|https://public.tableau.com|别人的看板可以拆开看怎么做的|拖拽建模、计算字段
+- NASA Eyes|https://eyes.nasa.gov|在浏览器里跟着探测器飞|三维引擎、轨道数据
+- Stellarium Web|https://stellarium-web.org|输入城市，看今晚的星空|星表、WebGL、坐标变换
+
+# sci|科研与开放科学
+ask: 什么样的结果会证明我错了|别人拿到我的文件，能不能一键跑出同一张图|哪一步是凭感觉决定的，写下来了吗|数据能不能公开，不能的话给什么替代
+arch: 一个文件夹装下全部：只读的原始数据、处理脚本、分析脚本、图、稿子。用一个命令从头跑到尾。环境版本锁定。每张图对应一个脚本。结果存成文件再画图，不要边算边画。
+- arXiv|https://arxiv.org|三十多年只做一件事：让论文马上能看到|投稿审核、LaTeX 编译、镜像
+- OpenReview|https://openreview.net|审稿意见公开，争论也公开|权限模型、评审流程、讨论串
+- Semantic Scholar|https://www.semanticscholar.org|告诉你哪次引用是真的有影响|引文分类、图谱、开放接口
+- Connected Papers|https://www.connectedpapers.com|输入一篇，看见它的邻居|文献相似度、力导向图
+- Zotero|https://www.zotero.org|浏览器里点一下，文献信息全进来|网页抓取规则、引文样式、同步
+- Jupyter|https://jupyter.org|代码、图、说明写在一起|内核协议、单元格、插件
+- Quarto|https://quarto.org|一份稿子同时出网页、PDF 和幻灯片|Pandoc、代码执行、模板
+- Typst|https://typst.app|比 LaTeX 好学，边写边看|Rust、增量编译、脚本语言
+- Overleaf|https://www.overleaf.com|几个人同时改一篇论文|协作编辑、容器编译、版本历史
+- OSF|https://osf.io|研究方案先登记，防止事后改口|预注册、文件存证、权限
+- Zenodo|https://zenodo.org|数据和代码也能有自己的编号，可以被引用|对象存储、元数据、持久标识
+- Zooniverse|https://www.zooniverse.org|大批志愿者帮忙认星系、认动物|任务分发、多人一致性、反馈
+- Nextstrain|https://nextstrain.org|病毒怎么传播，一棵树讲清楚|系统发育、时间地图、自动管线
+- CERN Open Data|https://opendata.cern.ch|真实的对撞数据，谁都能分析|大文件分发、容器环境、文档
+- 事件视界望远镜|https://eventhorizontelescope.org|几个洲的望远镜拼成地球那么大|干涉测量、图像重建、独立复核
+- GWOSC|https://gwosc.org|引力波的原始数据和教程一起公开|信号处理、笔记本教程
+- Allen Brain Map|https://portal.brain-map.org|大脑细胞图谱，能一直点到单个细胞|单细胞测序、三维图谱、检索
+- iNaturalist|https://www.inaturalist.org|拍一张照片，就是一条生态记录|图像识别、社区鉴定、地理数据
+- PubPeer|https://pubpeer.com|论文发表以后，还有人接着挑错|评论、浏览器插件
+- Folding@home|https://foldingathome.org|把闲着的电脑连成超级计算机|任务切分、校验、客户端
+- protocols.io|https://www.protocols.io|实验步骤写得能照做，还有版本|步骤编辑器、版本、持久标识
+- The Turing Way|https://book.the-turing-way.org|怎样做能重复的研究，很多人一起写|开源协作、文档站
+
+# sec|网络安全
+ask: 最值钱的东西是什么，谁会想要|密码、密钥、备份分别放在哪|如果明天被攻破，今天该留下什么记录|每个账号的权限是不是刚好够用
+arch: 登录交给成熟方案，不自己写加密。权限默认全关，用到再开。输入一律当成不可信。密钥放专门的地方，不进代码仓库。依赖定期扫描。关键操作留日志，日志不能被改。下面的攻防工具只在自己的设备或得到书面授权的目标上使用。
+- Let’s Encrypt|https://letsencrypt.org|把网站证书变成免费又自动|ACME 协议、证书透明、自动续期
+- Signal|https://signal.org|服务器自己也看不到内容|双棘轮协议、密封发送者
+- Tailscale|https://tailscale.com|几台设备像在同一间屋子，不用配防火墙|WireGuard、穿透、身份登录
+- Have I Been Pwned|https://haveibeenpwned.com|查密码泄露，却不用把密码交出去|哈希前缀查询、缓存
+- 1Password|https://1password.com|记一把总钥匙，每个网站都不一样|密钥派生、端到端加密、浏览器填充
+- Passkeys|https://passkeys.dev|用指纹代替密码，钓鱼网站骗不走|WebAuthn、非对称密钥、跨设备
+- VirusTotal|https://www.virustotal.com|一个文件让几十家引擎一起看|沙箱、引擎编排、样本库
+- Wireshark|https://www.wireshark.org|网络上每个字节都能看清|协议解析器、抓包、过滤语言
+- Ghidra|https://ghidra-sre.org|把机器码翻回能读的代码|反编译、中间表示、脚本
+- Burp Suite|https://portswigger.net/burp|拦住自己发出的请求，改一改再放行|代理、重放、扫描
+- OWASP Juice Shop|https://owasp.org/www-project-juice-shop/|故意做得千疮百孔的商店，给你练手|Node、Angular、计分板
+- OverTheWire|https://overthewire.org/wargames/|一关一关学命令行和安全|SSH 靶机、权限设计
+- Hack The Box|https://www.hackthebox.com|合法的靶场，有排名|虚拟机编排、隔离网络
+- OSS-Fuzz|https://google.github.io/oss-fuzz/|机器不停地喂随机数据，替开源项目找错|覆盖率引导、集群、自动报告
+- Semgrep|https://semgrep.dev|写一条像代码的规则，就能扫整个仓库|语法树匹配、规则库、持续集成
+- Trivy|https://trivy.dev|一条命令查出镜像里的漏洞|漏洞库、清单解析、Go
+- MITRE ATT&CK|https://attack.mitre.org|把攻击手法整理成一张地图|知识库、分类法
+- Qubes OS|https://www.qubes-os.org|每件事放在一个隔开的虚拟机里|Xen、窗口着色、最小权限
+- GrapheneOS|https://grapheneos.org|把手机系统逐层加固|安卓、内存分配器、沙箱
+- crt.sh|https://crt.sh|谁给你的域名发过证书，一查便知|只追加日志、默克尔树
+- age|https://age-encryption.org|加密一个文件只需要一条命令|现代密码算法、极简接口
+- Cloudflare Radar|https://radar.cloudflare.com|看见全球网络此刻的异常|流量抽样、聚合、可视化
+
+# biz|商业与增长
+ask: 第一个付钱的人是谁，叫得出名字吗|他现在用什么办法凑合|赚一单要花多少钱|停掉广告，还会有人来吗
+arch: 先手工做十单，再决定写什么软件。需要的系统通常只有五块：商品或服务页、收款、交付、客户记录、数据看板，都能先用现成服务拼起来。每个月只看三个数：来了多少人，多少人付钱，多少人又回来。
+- 拼多多拼团|https://www.pinduoduo.com|让用户自己去找下一个用户|拼团状态机、分享链路、库存锁定、风控
+- 瑞幸咖啡|https://www.lkcoffee.com|先用券养成习惯，再慢慢提高实付价|券系统、门店排产、用户分层
+- 蜜雪冰城|https://www.mxbc.com|一首歌唱遍街头，成本压得很低|供应链、加盟管理、内容传播
+- 泡泡玛特|https://www.popmart.com|不知道会抽到什么，所以还想买|概率设计、IP 运营、会员
+- Dropbox 邀请奖励|https://www.dropbox.com|邀请一个人，两边都得空间|邀请码、防刷、配额系统
+- Airbnb 早期拍照|https://www.airbnb.com|创始人自己上门拍照，先把房源变好看|摄影标准、对照实验、房源质量
+- Superhuman 的问卷|https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/|只问一句“用不了会多失望”，决定先做什么|问卷、用户分群、路线图
+- Basecamp|https://basecamp.com|少做功能，把周期定死|Ruby on Rails、小团队、固定周期
+- Nomads|https://nomads.com|一个人做出来的赚钱网站|PHP、SQLite、公开进展
+- Gumroad|https://gumroad.com|上传一个文件就能开卖|支付、数字交付、税务
+- Substack|https://substack.com|写信就能收钱，读者名单归作者|邮件送达、订阅、推荐网络
+- Product Hunt|https://www.producthunt.com|新产品每天重新排队|投票防刷、时间衰减排名
+- Zapier 应用目录|https://zapier.com/apps|两两组合生成大量页面，接住搜索流量|模板页、内部链接、接口目录
+- Canva 模板页|https://www.canva.com/templates/|人们搜什么，就有什么模板等着|模板库、长尾关键词、即时编辑
+- 多邻国的吉祥物|https://blog.duolingo.com|让猫头鹰有脾气，比打广告管用|内容团队、快速审批、品牌人设
+- Notion 模板市场|https://www.notion.com/templates|让用户替你教用户|创作者分成、模板复制、审核
+- Costco|https://www.costco.com|靠会员费赚钱，商品少加价|少选品、快周转、会员模型
+- Figma 社区|https://www.figma.com/community|设计师分享文件，新人因此学会软件|文件复制、权限、排行
+- Stripe Atlas|https://stripe.com/atlas|填几张表单就能开一家公司|表单流程、机构对接、状态通知
+- Y Combinator 资料库|https://www.ycombinator.com/library|把创业常见的坑一条条写下来|内容库、搜索
+- Buffer 公开账本|https://buffer.com/open|收入和工资都摊开给人看|指标看板、数据脱敏
+- 宜家|https://www.ikea.com|自己搬、自己装，价格才下得来|扁平包装、动线、目录
+- Indie Hackers|https://www.indiehackers.com|别人怎么赚到第一笔钱，数字都写着|社区、收入展示

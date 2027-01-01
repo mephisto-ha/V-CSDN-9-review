@@ -1,0 +1,32 @@
+{
+ "note": "逐处修正。at 为课程条目，from 必须能在原文中找到，构建时会检查。",
+ "replace": [
+  {
+   "at": "linux-af2e13",
+   "from": "hhttp://",
+   "to": "http://",
+   "why": "链接多了一个 h，打不开"
+  },
+  {
+   "at": "hfa-1f6c47",
+   "from": "<blockquote><p>\n你可以在{\" \"}\n  &lt;a\n    href=\"<span class=\"tm\" role=\"button\" tabindex=\"0\" data-t=\"https\">https</span>://huggingface.co/agents-course/notebooks/blob/main/unit2/smolagents/multiagent_notebook.ipynb\"\n    target=\"_blank\"</p>\n<blockquote>\n<div class=\"code\"><div class=\"code-bar\"><span>文本</span><button type=\"button\" class=\"cp\">复制</button></div><pre tabindex=\"0\"><span class=\"ln\">这个笔记本</span></pre></div>\n<p></a>{\" \"}\n  中跟随代码，可以使用 Google Colab 运行。</p>\n</blockquote>\n</blockquote>",
+   "to": "<blockquote><p>你可以在<a href=\"https://huggingface.co/agents-course/notebooks/blob/main/unit2/smolagents/multiagent_notebook.ipynb\" target=\"_blank\" rel=\"noreferrer\">这个笔记本</a>中跟随代码，可以使用 Google Colab 运行。</p></blockquote>",
+   "why": "原文的 JSX 链接没有转换，页面上显示成代码"
+  }
+ ],
+ "pins": {
+  "note": "资料包文件与该提交逐个比对，内容一致",
+  "esp": "4c2820d377d1375e787bcef612f0c32c1427d183",
+  "vllm": "ba41cc90e8ef7f236347b2f1599eec2cbb9e1f0d",
+  "rag": "1160b58b6e13cc11422c153f4124d682d87de67b",
+  "d2l": "e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+  "gdocs": "e6f95ad22fb60b817833a98dcee03696ed17325e",
+  "godot": "64e8cd6dd1495acf1dfa1461d632b9b18abeab0e"
+ },
+ "sources": {
+  "plan": {
+   "n": "规划模板（Rust RFC 与 Kubernetes KEP，英文原文）",
+   "u": "https://github.com/kubernetes/enhancements"
+  }
+ }
+}

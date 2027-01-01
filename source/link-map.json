@@ -1,0 +1,493 @@
+{
+ "oiw-e5f42b": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/editor/vscode.md": "/l/c.3",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/editor/guide.md#在-debian-或-ubuntu-安装": "/l/cpp.2",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/cmd.md": "/l/c.4"
+ },
+ "oiw-3c65bd": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/compile-debug.md": "/l/c.26",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/[Comparison\\_of\\_command\\_shells#Interactive\\_features](https://en.wikipedia.org/wiki/Comparison_of_command_shells#Interactive_features)": "https://en.wikipedia.org/wiki/Comparison_of_command_shells#Interactive_features"
+ },
+ "oiw-5d459d": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/compiler.md": "/l/c.1"
+ },
+ "oiw-d7fa88": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/cmd.md": "/l/c.4"
+ },
+ "oiw-6a9c30": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/pointer.md#空指针": "/l/cpp.10"
+ },
+ "oiw-15e109": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/reference.md": "/l/cpp.13",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/pointer.md": "/l/cpp.10",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/var.md#类型转换": "/l/cpp.4"
+ },
+ "oiw-124f5e": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/class.md": "/l/cpp.14"
+ },
+ "oiw-4d0cc2": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/func.md": "/l/cpp.11",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/reference.md": "/l/cpp.13"
+ },
+ "oiw-a2bece": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/value-category.md#常见误区": "/l/cpp.20",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/value-category.md#stdmove": "/l/cpp.20",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/value-category.md#复制消除": "/l/cpp.20"
+ },
+ "oiw-94569a": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/struct.md": "/l/cpp.9"
+ },
+ "oiw-3ab034": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/basic.md#cin-与-cout": "/l/cpp.3"
+ },
+ "oiw-e40841": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/basic.md#define-命令": "/l/cpp.3"
+ },
+ "oiw-933b95": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/new.md#stdfunction": "/l/cpp.19",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/new.md#函数对象": "/l/cpp.19",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/reference.md": "/l/cpp.13"
+ },
+ "oiw-c0b9f2": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/const.md#常量表达式-constexprc11": "/l/cpp.16",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/lang/lambda.md": "/l/cpp.18"
+ },
+ "rust-b6a1b8": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch01-01-installation.html#故障排除troubleshooting": "/l/rust.1",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-04-useful-development-tools.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-04-useful-development-tools.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch20-05-macros.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch20-05-macros.md"
+ },
+ "rust-ab8dea": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch01-01-installation.html#安装": "/l/rust.1",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-05-editions.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-05-editions.md"
+ },
+ "rust-72abe2": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch06-02-match.html": "/l/rust.15",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-01-variables-and-mutability.html#变量和可变性": "/l/rust.5",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#整型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-02-recoverable-errors-with-result.html": "/l/rust.18",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-01-variables-and-mutability.html#遮蔽": "/l/rust.5",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-04-comments.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-04-comments.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch06-00-enums.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch06-00-enums.md"
+ },
+ "rust-64202c": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#数据类型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#比较猜测的数字和秘密数字": "/l/rust.4",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#使用变量储存值": "/l/rust.4"
+ },
+ "rust-81a911": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch04-01-what-is-ownership.html#栈stack与堆heap": "/l/rust.9",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-05-control-flow.html#控制流": "/l/rust.8",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#比较猜测的数字和秘密数字": "/l/rust.4",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-01-vectors.html": "/l/rust.16",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.html#使用字符串储存-utf-8-编码的文本": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.md#使用字符串储存-utf-8-编码的文本",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-01-unrecoverable-errors-with-panic.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-01-unrecoverable-errors-with-panic.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-02-operators.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-02-operators.md"
+ },
+ "rust-994473": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#猜测正确后退出": "/l/rust.4",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#比较猜测的数字和秘密数字": "/l/rust.4"
+ },
+ "rust-e256ba": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch10-02-traits.html": "/l/rust.20",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#数据类型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch05-03-method-syntax.html#方法": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch05-03-method-syntax.md#方法",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.md"
+ },
+ "rust-9b9ec7": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch06-02-match.html#绑定值的模式": "/l/rust.15",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch15-02-deref.html#在函数和方法中使用-deref-强制转换": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch15-02-deref.md#在函数和方法中使用-deref-强制转换",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.html#使用字符串储存-utf-8-编码的文本": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.md#使用字符串储存-utf-8-编码的文本",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-02-iterators.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-02-iterators.md"
+ },
+ "rust-a29a75": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch04-01-what-is-ownership.html#只在栈上的数据拷贝": "/l/rust.9",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch04-01-what-is-ownership.html#使用移动的变量与数据交互": "/l/rust.9",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#元组类型": "/l/rust.6"
+ },
+ "rust-f6efe7": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#元组类型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch12-06-writing-to-stderr-instead-of-stdout.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch12-06-writing-to-stderr-instead-of-stdout.md"
+ },
+ "rust-59309c": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#元组类型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch19-00-patterns.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch19-00-patterns.md"
+ },
+ "rust-1ddf12": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch03-02-data-types.html#数据类型": "/l/rust.6",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch15-02-deref.html#追踪引用的值": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch15-02-deref.md#追踪引用的值"
+ },
+ "rust-5c2d76": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch10-02-traits.html": "/l/rust.20",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch10-03-lifetime-syntax.html#生命周期确保引用有效": "/l/rust.21",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/[https:/en.wikipedia.org/wiki/SipHash](https:/en.wikipedia.org/wiki/SipHash)": "https://en.wikipedia.org/wiki/SipHash"
+ },
+ "rust-fe5885": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch02-00-guessing-game-tutorial.html#使用-result-类型来处理潜在的错误": "/l/rust.4",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-02-trait-objects.html#使用-trait-object-来抽象出共享行为": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-02-trait-objects.md#使用-trait-object-来抽象出共享行为"
+ },
+ "rust-a952e5": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch04-03-slices.html#字符串-slice-作为参数": "/l/rust.11",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch04-02-references-and-borrowing.html#引用与借用": "/l/rust.10"
+ },
+ "rust-a72c42": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-02-recoverable-errors-with-result.html#-运算符快捷方式": "/l/rust.18",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-02-recoverable-errors-with-result.html": "/l/rust.18",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-00-functional-features.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-00-functional-features.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-00-oop.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-00-oop.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-03-to-panic-or-not-to-panic.html#错误处理指导原则": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-03-to-panic-or-not-to-panic.md#错误处理指导原则",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-03-to-panic-or-not-to-panic.html#为验证创建自定义类型": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch09-03-to-panic-or-not-to-panic.md#为验证创建自定义类型"
+ },
+ "jc-744fd2": {
+  "https://github.com/dunwu/javacore/tree/master/docs/01.Java/JavaCore/%E5%9F%BA%E7%A1%80/[JavaCore]数据类型.md": "/l/java.6"
+ },
+ "owasp-359bc3": {
+  "https://github.com/OWASP/Top10/blob/master/2021/docs/zh-Hant/A06_2021-Vulnerable_and_Outdated_Components.md": "/l/sec.25"
+ },
+ "web-e5fdc1": {
+  "https://github.com/microsoft/Web-Dev-For-Beginners/tree/main/translations/zh-CN/7-bank-project/1-template-route/README.md": "/l/webdev.17"
+ },
+ "web-363b71": {
+  "https://github.com/microsoft/Web-Dev-For-Beginners/tree/main/translations/zh-CN/7-bank-project/2-forms/README.md": "/l/webdev.18"
+ },
+ "web-91666c": {
+  "https://github.com/microsoft/Web-Dev-For-Beginners/tree/main/translations/zh-CN/7-bank-project/3-data/README.md": "/l/webdev.19"
+ },
+ "iot-c1718c": {
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/3-sensors-and-actuators/pi-sensor.md": "/l/hw.7",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/3-sensors-and-actuators/virtual-device-sensor.md": "/l/hw.6"
+ },
+ "iot-346e04": {
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#receive-telemetry-from-the-mqtt-broker": "/l/hw.8",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/2-farm/lessons/1-predict-plant-growth/pi-temp.md": "/l/hw.10"
+ },
+ "iot-7b6f5c": {
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#write-the-server-code": "/l/hw.8",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#connect-your-iot-device-to-mqtt": "/l/hw.8",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#send-commands-to-the-mqtt-broker": "/l/hw.8",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#handle-commands-on-the-iot-device": "/l/hw.8",
+  "https://github.com/microsoft/IoT-For-Beginners/tree/main/translations/zh-CN/1-getting-started/lessons/4-connect-internet/README.md#send-telemetry-from-your-iot-device": "/l/hw.8"
+ },
+ "ml-8328c3": {
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/7-TimeSeries/1-Introduction/README.md": "/l/ml.15",
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/4-Classification/1-Introduction/README.md": "/l/ml.8",
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/4-Classification/2-Classifiers-1/README.md": "/l/ml.9",
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/5-Clustering/1-Visualize/README.md": "/l/ml.11"
+ },
+ "ml-ec2474": {
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/4-Classification/1-Introduction/README.md": "/l/ml.8"
+ },
+ "ml-dd81c9": {
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/5-Clustering/2-K-Means/README.md": "/l/ml.12",
+  "https://github.com/microsoft/ML-For-Beginners/tree/main/translations/zh-CN/2-Regression/1-Tools/README.md": "/l/ml.4"
+ },
+ "mdn-47e269": {
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Animations/Using": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Animations/Using",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Properties/transition-timing-function": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/transition-timing-function",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Values/easing-function": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Values/easing-function",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Properties/transition-duration": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/transition-duration",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Properties/transition-delay": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/transition-delay",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Properties/transition-property": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/transition-property",
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Animations/Animatable_properties": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Animations/Animatable_properties"
+ },
+ "mdn-e54aff": {
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Transitions/Using": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Transitions/Using",
+  "https://github.com/zh-CN/docs/Web/API/Web_Animations_API/Tips": "https://developer.mozilla.org/zh-CN/docs/Web/API/Web_Animations_API/Tips"
+ },
+ "mdn-4e4fbc": {
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Animations": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Animations",
+  "https://github.com/zh-CN/docs/Web/API/Animation/finish_event": "https://developer.mozilla.org/zh-CN/docs/Web/API/Animation/finish_event",
+  "https://github.com/zh-CN/docs/Web/API/Animation/finish": "https://developer.mozilla.org/zh-CN/docs/Web/API/Animation/finish",
+  "https://github.com/zh-CN/docs/Web/API/Web_Animations_API": "https://developer.mozilla.org/zh-CN/docs/Web/API/Web_Animations_API",
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Transitions": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Transitions",
+  "https://github.com/zh-CN/docs/Web/API/Animation/currentTime": "https://developer.mozilla.org/zh-CN/docs/Web/API/Animation/currentTime",
+  "https://github.com/zh-CN/docs/Web/CSS/Reference/Properties/animation-timing-function": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Reference/Properties/animation-timing-function",
+  "https://github.com/zh-CN/docs/Web/API/Animation/cancel": "https://developer.mozilla.org/zh-CN/docs/Web/API/Animation/cancel",
+  "https://github.com/zh-CN/docs/Web/API/Animation/cancel_event": "https://developer.mozilla.org/zh-CN/docs/Web/API/Animation/cancel_event"
+ },
+ "mdn-de397d": {
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Animations/Using": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Animations/Using",
+  "https://github.com/zh-CN/docs/Web/CSS/Guides/Transitions/Using": "https://developer.mozilla.org/zh-CN/docs/Web/CSS/Guides/Transitions/Using"
+ },
+ "mdn-9c79b3": {
+  "https://github.com/zh-CN/docs/Web/API/HTMLCanvasElement": "https://developer.mozilla.org/zh-CN/docs/Web/API/HTMLCanvasElement",
+  "https://github.com/zh-CN/docs/Web/API/WebGL_API": "https://developer.mozilla.org/zh-CN/docs/Web/API/WebGL_API",
+  "https://github.com/zh-CN/docs/Web/HTML/Reference/Elements/canvas#width": "https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Elements/canvas#width",
+  "https://github.com/zh-CN/docs/Web/HTML/Reference/Elements/canvas#height": "https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Elements/canvas#height",
+  "https://github.com/zh-CN/docs/Web/HTML/Reference/Global_attributes/id": "https://developer.mozilla.org/zh-CN/docs/Web/HTML/Reference/Global_attributes/id",
+  "https://github.com/zh-CN/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors": "https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Applying_styles_and_colors"
+ },
+ "mdn-ac11aa": {
+  "https://github.com/zh-CN/docs/Web/API/CanvasRenderingContext2D#paths": "https://developer.mozilla.org/zh-CN/docs/Web/API/CanvasRenderingContext2D#paths",
+  "https://github.com/zh-CN/docs/Web/API/Path2D/Path2D#using_svg_paths": "https://developer.mozilla.org/zh-CN/docs/Web/API/Path2D/Path2D#using_svg_paths",
+  "https://github.com/zh-CN/docs/Web/API/Canvas_API/Tutorial/Basic_usage": "https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Basic_usage"
+ },
+ "mdn-74c3f7": {
+  "https://github.com/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Infinity": "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Infinity",
+  "https://github.com/zh-CN/docs/Web/API/Canvas_API/Tutorial/Compositing#clipping_paths": "https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Compositing#clipping_paths"
+ },
+ "mdn-b6a6a5": {
+  "https://github.com/zh-CN/docs/Games/Anatomy": "https://developer.mozilla.org/zh-CN/docs/Games/Anatomy",
+  "https://github.com/zh-CN/docs/Web/API/Canvas_API/Tutorial/Advanced_animations": "https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Advanced_animations",
+  "https://github.com/zh-CN/docs/Games": "https://developer.mozilla.org/zh-CN/docs/Games"
+ },
+ "mdn-67df78": {
+  "https://github.com/zh-CN/docs/Web/API/Element/mousemove_event": "https://developer.mozilla.org/zh-CN/docs/Web/API/Element/mousemove_event",
+  "https://github.com/zh-CN/docs/Games": "https://developer.mozilla.org/zh-CN/docs/Games",
+  "https://github.com/zh-CN/docs/Games/Techniques": "https://developer.mozilla.org/zh-CN/docs/Games/Techniques",
+  "https://github.com/zh-CN/docs/Web/API/Element/click_event": "https://developer.mozilla.org/zh-CN/docs/Web/API/Element/click_event",
+  "https://github.com/zh-CN/docs/Web/API/Canvas_API/Tutorial/Basic_animations": "https://developer.mozilla.org/zh-CN/docs/Web/API/Canvas_API/Tutorial/Basic_animations"
+ },
+ "oiw-922cd4": {
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/[Sourcetree](https:/www.sourcetreeapp.com/)": "https://www.sourcetreeapp.com/",
+  "https://github.com/OI-wiki/OI-wiki/blob/master/docs/tools/[TortoiseGit](https:/tortoisegit.org/)": "https://tortoisegit.org/"
+ },
+ "hf-79203d": {
+  "https://github.com/course/chapter0": "https://huggingface.co/learn/llm-course/zh-CN/chapter0/1"
+ },
+ "hf-4f404d": {
+  "https://github.com/course/chapter1": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1"
+ },
+ "hf-35d26d": {
+  "https://github.com/course/chapter1": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1"
+ },
+ "hf-d91fb4": {
+  "https://github.com/Couse/chapter3": "https://huggingface.co/learn/llm-course/zh-CN/chapter3/1"
+ },
+ "hf-25f28f": {
+  "https://github.com/course/chapter1": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1",
+  "https://github.com/course/chapter2": "https://huggingface.co/learn/llm-course/zh-CN/chapter2/1"
+ },
+ "hf-6e3b5c": {
+  "https://github.com/course/chapter7": "https://huggingface.co/learn/llm-course/zh-CN/chapter7/1",
+  "https://github.com/course/chapter2": "https://huggingface.co/learn/llm-course/zh-CN/chapter2/1",
+  "https://github.com/course/chapter4/3": "https://huggingface.co/learn/llm-course/zh-CN/chapter4/3"
+ },
+ "hf-78950c": {
+  "https://github.com/course/chapter5/2": "https://huggingface.co/learn/llm-course/zh-CN/chapter5/2",
+  "https://github.com/course/chapter3": "https://huggingface.co/learn/llm-course/zh-CN/chapter3/1"
+ },
+ "hf-df2446": {
+  "https://github.com/course/chapter6": "https://huggingface.co/learn/llm-course/zh-CN/chapter6/1",
+  "https://github.com/course/chapter6/4": "https://huggingface.co/learn/llm-course/zh-CN/chapter6/4",
+  "https://github.com/course/chapter7/3": "https://huggingface.co/learn/llm-course/zh-CN/chapter7/3",
+  "https://github.com/course/chapter1": "https://huggingface.co/learn/llm-course/zh-CN/chapter1/1",
+  "https://github.com/course/chapter3": "https://huggingface.co/learn/llm-course/zh-CN/chapter3/1"
+ },
+ "fl-c5e61d": {
+  "https://github.com/reference/flutter-cli": "https://docs.flutter.cn/reference/flutter-cli"
+ },
+ "fl-9e79a8": {
+  "https://github.com/language/constructors": "https://dart.cn/language/constructors",
+  "https://github.com/language/branches#switch-expressions": "https://dart.cn/language/branches#switch-expressions",
+  "https://github.com/language/enums": "https://dart.cn/language/enums"
+ },
+ "fl-a7a827": {
+  "https://github.com/language/records": "https://dart.cn/language/records",
+  "https://github.com/ui/dot-shorthands": "https://docs.flutter.cn/ui/dot-shorthands",
+  "https://github.com/language/collections#for-element": "https://dart.cn/language/collections#for-element"
+ },
+ "fl-0ea85b": {
+  "https://github.com/tools/android-studio#assists-quick-fixes": "https://docs.flutter.cn/tools/android-studio#assists-quick-fixes"
+ },
+ "fl-e3e297": {
+  "https://github.com/language/variables#wildcard-variables": "https://dart.cn/language/variables#wildcard-variables"
+ },
+ "fl-a3c7ff": {
+  "https://github.com/app-architecture/guide": "https://docs.flutter.cn/app-architecture/guide",
+  "https://github.com/tutorial/json": "https://dart.cn/tutorial/json"
+ },
+ "fl-0e531c": {
+  "https://github.com/language/error-handling#catch": "https://dart.cn/language/error-handling#catch"
+ },
+ "fl-0a654b": {
+  "https://github.com/ui/layout/constraints": "https://docs.flutter.cn/ui/layout/constraints",
+  "https://github.com/tools/android-studio": "https://docs.flutter.cn/tools/android-studio",
+  "https://github.com/tools/devtools": "https://docs.flutter.cn/tools/devtools",
+  "https://github.com/tools/vs-code": "https://docs.flutter.cn/tools/vs-code"
+ },
+ "fl-8362a4": {
+  "https://github.com/about/versions/17/features#pqc-apk-signing": "https://developer.android.google.cn/about/versions/17/features#pqc-apk-signing",
+  "https://github.com/guide/topics/manifest/application-element": "https://developer.android.google.cn/guide/topics/manifest/application-element",
+  "https://github.com/ndk/guides/abis#86-64": "https://developer.android.google.cn/ndk/guides/abis#86-64",
+  "https://github.com/studio/publish/versioning": "https://developer.android.google.cn/studio/publish/versioning",
+  "https://github.com/studio/command-line/bundletool#deploy_with_bundletool": "https://developer.android.google.cn/studio/command-line/bundletool#deploy_with_bundletool",
+  "https://github.com/deployment/obfuscate": "https://docs.flutter.cn/deployment/obfuscate",
+  "https://github.com/guide/topics/manifest/uses-permission-element": "https://developer.android.google.cn/guide/topics/manifest/uses-permission-element",
+  "https://github.com/guide/topics/resources/providing-resources#AlternativeResources": "https://developer.android.google.cn/guide/topics/resources/providing-resources#AlternativeResources",
+  "https://github.com/develop/ui/views/launch/icon_design_adaptive": "https://developer.android.google.cn/develop/ui/views/launch/icon_design_adaptive",
+  "https://github.com/studio/build/multidex": "https://developer.android.google.cn/studio/build/multidex",
+  "https://github.com/studio/publish/app-signing#generate-key": "https://developer.android.google.cn/studio/publish/app-signing#generate-key",
+  "https://github.com/studio/publish/upload-bundle": "https://developer.android.google.cn/studio/publish/upload-bundle",
+  "https://github.com/guide/app-bundle": "https://developer.android.google.cn/guide/app-bundle",
+  "https://github.com/reference/supported-platforms": "https://docs.flutter.cn/reference/supported-platforms",
+  "https://github.com/guide/topics/manifest/manifest-intro": "https://developer.android.google.cn/guide/topics/manifest/manifest-intro",
+  "https://github.com/studio/command-line/bundletool#generate_apks": "https://developer.android.google.cn/studio/command-line/bundletool#generate_apks",
+  "https://github.com/packages/flutter_launcher_icons": "https://pub-web.flutter-io.cn/packages/flutter_launcher_icons",
+  "https://github.com/studio/build/shrink-code": "https://developer.android.google.cn/studio/build/shrink-code",
+  "https://github.com/ndk/guides/abis#arm64-v8a": "https://developer.android.google.cn/ndk/guides/abis#arm64-v8a",
+  "https://github.com/ndk/guides/abis#v7a": "https://developer.android.google.cn/ndk/guides/abis#v7a",
+  "https://github.com/platform-integration/android/platform-views": "https://docs.flutter.cn/platform-integration/android/platform-views",
+  "https://github.com/develop/android/mdc-android": "https://m3.material.io/develop/android/mdc-android",
+  "https://github.com/whats-new-in-flutter-3-22": "https://blog.flutter.dev/whats-new-in-flutter-3-22",
+  "https://github.com/studio/publish/app-signing.html#generate-key": "https://developer.android.google.cn/studio/publish/app-signing.html#generate-key",
+  "https://github.com/studio/build/#module-level": "https://developer.android.google.cn/studio/build/#module-level"
+ },
+ "fl-3f76c3": {
+  "https://github.com/account/ios/identifier/bundle": "https://developer.apple.com/account/ios/identifier/bundle",
+  "https://github.com/deployment/obfuscate": "https://docs.flutter.cn/deployment/obfuscate",
+  "https://github.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html": "https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html",
+  "https://github.com/design/human-interface-guidelines/app-icons#iOS-iPadOS": "https://developer.apple.com/design/human-interface-guidelines/app-icons#iOS-iPadOS",
+  "https://github.com/library/content/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html": "https://developer.apple.com/library/content/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html",
+  "https://github.com/design/human-interface-guidelines/app-icons/": "https://developer.apple.com/design/human-interface-guidelines/app-icons/"
+ },
+ "fl-aa44d7": {
+  "https://github.com/packages/msix": "https://pub-web.flutter-io.cn/packages/msix",
+  "https://github.com/platform-integration/windows/building#msix-packaging": "https://docs.flutter.cn/platform-integration/windows/building#msix-packaging"
+ },
+ "fl-cafe50": {
+  "https://github.com/support/app-store-connect/": "https://developer.apple.com/support/app-store-connect/",
+  "https://github.com/support/compare-memberships/": "https://developer.apple.com/support/compare-memberships/",
+  "https://github.com/deployment/obfuscate": "https://docs.flutter.cn/deployment/obfuscate",
+  "https://github.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html": "https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html",
+  "https://github.com/app-store/review/": "https://developer.apple.com/app-store/review/",
+  "https://github.com/reference/supported-platforms": "https://docs.flutter.cn/reference/supported-platforms",
+  "https://github.com/library/content/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html": "https://developer.apple.com/library/content/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html",
+  "https://github.com/account/resources/identifiers/list": "https://developer.apple.com/account/resources/identifiers/list",
+  "https://github.com/app-store/submissions/": "https://developer.apple.com/app-store/submissions/",
+  "https://github.com/design/human-interface-guidelines/macos/icons-and-images/app-icon/": "https://developer.apple.com/design/human-interface-guidelines/macos/icons-and-images/app-icon/"
+ },
+ "fl-ec1a34": {
+  "https://github.com/release/breaking-changes/viewport-fit-cover-safe-area": "https://docs.flutter.cn/release/breaking-changes/viewport-fit-cover-safe-area",
+  "https://github.com/docs/hosting": "https://firebase.google.cn/docs/hosting",
+  "https://github.com/platform-integration/web/initialization#bootstrapping": "https://docs.flutter.cn/platform-integration/web/initialization#bootstrapping",
+  "https://github.com/web/deployment#serving-wasm-in-production": "https://dart.cn/web/deployment#serving-wasm-in-production",
+  "https://github.com/platform-integration/web/wasm": "https://docs.flutter.cn/platform-integration/web/wasm",
+  "https://github.com/platform-integration/web/embedding-flutter-web": "https://docs.flutter.cn/platform-integration/web/embedding-flutter-web",
+  "https://github.com/platform-integration/web/initialization#customize-the-flutter-loader": "https://docs.flutter.cn/platform-integration/web/initialization#customize-the-flutter-loader",
+  "https://github.com/docs/cli#install_the_firebase_cli": "https://firebase.google.cn/docs/cli#install_the_firebase_cli",
+  "https://github.com/platform-integration/web/web-images": "https://docs.flutter.cn/platform-integration/web/web-images",
+  "https://github.com/packages/dhttpd": "https://pub-web.flutter-io.cn/packages/dhttpd",
+  "https://github.com/platform-integration/web/faq#how-do-i-configure-my-cache-headers": "https://docs.flutter.cn/platform-integration/web/faq#how-do-i-configure-my-cache-headers",
+  "https://github.com/web/wasm": "https://dart.cn/web/wasm"
+ },
+ "fl-9aa46a": {
+  "https://github.com/deployment/web": "https://docs.flutter.cn/deployment/web",
+  "https://github.com/testing/build-modes#release": "https://docs.flutter.cn/testing/build-modes#release"
+ },
+ "fl-5aadcd": {
+  "https://github.com/documentation/xcode/setting-the-next-build-number-for-xcode-cloud-builds#Set-the-next-build-number-to-a-custom-value": "https://developer.apple.com/documentation/xcode/setting-the-next-build-number-for-xcode-cloud-builds#Set-the-next-build-number-to-a-custom-value",
+  "https://github.com/documentation/xcode/xcode-cloud-workflow-reference": "https://developer.apple.com/documentation/xcode/xcode-cloud-workflow-reference"
+ },
+ "oh-3a5fc3": {
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/quick-start/app-configuration-file.md": "/l/app.24"
+ },
+ "oh-5810ab": {
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-layout-development-grid-layout.md": "/l/app.28",
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-layout-development-linear.md": "/l/app.26",
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-layout-development-flex-layout.md": "/l/app.27"
+ },
+ "oh-dec726": {
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-layout-development-create-list.md#添加滚动条": "/l/app.29",
+  "https://github.com/openharmony/docs/blob/master/zh-cn/application-dev/ui/arkts-layout-development-flex-layout.md#基本概念": "/l/app.27"
+ },
+ "mla-2fedf6": {
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Learning-Environment-Create-New.md": "/l/unity.22",
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Installation.md": "/l/unity.20",
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Getting-Started-with-Balance-Ball.md": "/l/unity.21",
+  "https://github.com/docs/Background-Unity.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-Unity.md",
+  "https://github.com/docs/Training-on-Amazon-Web-Service.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-on-Amazon-Web-Service.md",
+  "https://github.com/docs/Feature-Monitor.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Feature-Monitor.md",
+  "https://github.com/docs/Background-TensorFlow.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-TensorFlow.md",
+  "https://github.com/docs/Training-Curriculum-Learning.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-Curriculum-Learning.md",
+  "https://github.com/docs/Background-Machine-Learning.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-Machine-Learning.md",
+  "https://github.com/docs/Training-on-Microsoft-Azure.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-on-Microsoft-Azure.md",
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Training-on-Microsoft-Azure.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-on-Microsoft-Azure.md",
+  "https://github.com/docs/Learning-Environment-Design-Agents.md#on-demand-decision-making": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Learning-Environment-Design-Agents.md#on-demand-decision-making",
+  "https://github.com/docs/Python-LLAPI.md": "",
+  "https://github.com/docs/Using-Docker.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Using-Docker.md",
+  "https://github.com/docs/Training-Imitation-Learning.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-Imitation-Learning.md",
+  "https://github.com/docs/Learning-Environment-Design-Brains.md#using-the-broadcast-feature": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Learning-Environment-Design-Brains.md#using-the-broadcast-feature",
+  "https://github.com/docs/Learning-Environment-Design-Agents.md#multiple-visual-observations": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Learning-Environment-Design-Agents.md#multiple-visual-observations",
+  "https://github.com/docs/Feature-Memory.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Feature-Memory.md"
+ },
+ "mla-3b7748": {
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Installation.md": "/l/unity.20",
+  "https://github.com/docs/Training-Curriculum-Learning.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-Curriculum-Learning.md",
+  "https://github.com/docs/Background-Jupyter.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-Jupyter.md"
+ },
+ "mla-d55d75": {
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/docs/Installation.md": "/l/unity.20",
+  "https://github.com/docs/Background-Jupyter.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-Jupyter.md",
+  "https://github.com/docs/Training-ML-Agents.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Training-ML-Agents.md"
+ },
+ "ts-f48516": {
+  "https://github.com/microsoft/TypeScript/tree/main/src/lib": ""
+ },
+ "rust-03e409": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-02-trait-objects.html#使用-trait-object-来抽象出共享行为": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch18-02-trait-objects.md#使用-trait-object-来抽象出共享行为",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch05-03-method-syntax.html#方法语法": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch05-03-method-syntax.md#方法语法"
+ },
+ "rust-56d5d2": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.html#控制测试如何运行": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.md#控制测试如何运行",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch14-02-publishing-to-crates-io.html#文档注释作为测试": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch14-02-publishing-to-crates-io.md#文档注释作为测试",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.html#除非特别指定否则忽略测试": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.md#除非特别指定否则忽略测试",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/appendix-03-derivable-traits.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-03-paths-for-referring-to-an-item-in-the-module-tree.md",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.html#使用--运算符或-format-宏拼接字符串": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch08-02-strings.md#使用--运算符或-format-宏拼接字符串",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.html#通过名称运行部分测试": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch11-02-running-tests.md#通过名称运行部分测试"
+ },
+ "rust-c1de05": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-04-bringing-paths-into-scope-with-the-use-keyword.html#创建惯用的-use-路径": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch07-04-bringing-paths-into-scope-with-the-use-keyword.md#创建惯用的-use-路径",
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-00-functional-features.html": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-00-functional-features.md"
+ },
+ "rust-018cdc": {
+  "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-01-closures.html#捕获环境": "https://github.com/KaiserY/trpl-zh-cn/blob/main/src/ch13-01-closures.md#捕获环境"
+ },
+ "jc-84ff80": {
+  "https://github.com/Snailclimb/JavaGuide/blob/master/docs/java/BIO-NIO-AIO.md": ""
+ },
+ "linux-fcf44e": {
+  "https://github.com/dunwu/OS/blob/master/docs/vim.md": ""
+ },
+ "db-83acef": {
+  "https://github.com/dunwu/db-tutorial/blob/master/docs/sql/mysql/mysql-index.md": ""
+ },
+ "plan-6d7910": {
+  "https://github.com/rust-lang/rfcs/pull/0000": "-",
+  "https://github.com/rust-lang/rust/issues/0000": "-"
+ },
+ "plan-8e4764": {
+  "https://github.com/kubernetes/kubernetes/blob/2334b8469e1983c525c0c6382125710093a25883/test/e2e/...": "-",
+  "https://github.com/kubernetes/kubernetes/blob/2334b8469e1983c525c0c6382125710093a25883/test/integration/...": "-"
+ },
+ "hfa-82ed81": {
+  "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/tools": "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/tools.mdx",
+  "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/what-are-llms": "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/what-are-llms.mdx"
+ },
+ "hfa-c0fdca": {
+  "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/actions": "https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit1/actions.mdx"
+ },
+ "ais-97a511": {
+  "https://github.com/Infrasys-AI/AISystem/blob/main/01Introduction/Best Paper": ""
+ },
+ "dk-45ef58": {
+  "https://github.com/docker/docker.github.io/blob/master/registry/deploying.md": "",
+  "https://github.com/konstruktoid/Docker/blob/master/Security/CheatSheet.adoc": "",
+  "https://github.com/docker/docker/tree/master/contrib/syntax/textmate": ""
+ },
+ "mla-ed9109": {
+  "https://github.com/docs/Background-Jupyter.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-Jupyter.md",
+  "https://github.com/docs/Using-Docker.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Using-Docker.md",
+  "https://github.com/Unity-Technologies/ml-agents/blob/develop/localized_docs/zh-CN/python/requirements.txt": "",
+  "https://github.com/docs/Installation-Anaconda-Windows.md": "https://github.com/Unity-Technologies/ml-agents/blob/release_1/docs/Installation-Anaconda-Windows.md",
+  "https://github.com/docs/Background-TensorFlow.md": "https://github.com/Unity-Technologies/ml-agents/blob/0.5.0/docs/Background-TensorFlow.md"
+ },
+ "ues-04c6e9": {
+  "https://github.com/billymcguffin": "",
+  "https://github.com/danlvr/ue5-style-guide/blob/main/README_PTBR.md": ""
+ }
+}

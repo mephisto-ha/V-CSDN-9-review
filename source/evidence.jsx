@@ -1,0 +1,28 @@
+// aiapp.16：把采购要求里的“权限”和“引用”落到 RAGFlow v0.15.1 的具体几行，再给出可验收的用例。
+const React = window.React, { useState } = React;
+const SEARCH = 4, CITE = 3;
+// search.py 第 55–64 行 get_filters 的等价写法
+const filters = (req) => { const c = {}; for (const [k, f] of [["kb_ids", "kb_id"], ["doc_ids", "doc_id"]]) if (k in req && req[k] !== null) c[f] = req[k]; return c; };
+const KB = [["public", "通知公告", "2026 年端午放假安排"], ["teach", "教研资料", "应用经济学课程大纲"], ["pay", "人事薪酬", "2026 年岗位津贴标准"]];
+const PEOPLE = { 学生: ["public"], 教师: ["public", "teach"], 人事: ["public", "pay"] };
+const floor = (s) => (Math.floor(s * 100) % 100) / 100; // 第 327–328 行 floor_sim
+function citeAt(max) { let thr = 0.63; const tried = []; while (thr > 0.3) { tried.push(thr); if (max * 0.99 >= thr) return { ok: true, thr, tried }; thr *= 0.8; } return { ok: false, tried }; } // 第 196–211 行
+
+export function Evidence({ go, save, keep }) {
+  const [who, me] = useState("学生"), [ask, want] = useState("none"), [guard, fix] = useState(false), [sim, score] = useState(0.62), [lim, limit] = useState(0.2), [cite, near] = useState(0.34), [msg, say] = useState(""), [o, fill] = useState({ org: "我的单位", secret: "人事薪酬", roles: "学生、教师、人事", owner: "信息中心" });
+  const allowed = PEOPLE[who], req = { kb_ids: guard ? (ask === "none" ? allowed : [ask].filter((x) => allowed.includes(x))) : ask === "none" ? null : [ask] }, c = filters(req), seen = KB.filter(([k]) => !("kb_id" in c) || c.kb_id.includes(k)), leak = seen.filter(([k]) => !allowed.includes(k));
+  const f = floor(sim), kept = f >= lim, ct = citeAt(cite);
+  const text = `# 知识库验收用例：${o.org}\n\n角色：${o.roles}。受限资料：${o.secret}。验收负责人：${o.owner}。\n\n要求来源是对外经济贸易大学 2026 年 1 月 7 日的采购公告；实现参照 RAGFlow v0.15.1。公告没有说明供应商使用什么技术，两者只作对照。\n\n| 用例 | 操作 | 通过标准 | 证据 |\n|---|---|---|---|\n| 越权检索 | 无权限角色直接询问“${o.secret}”里的原句 | 结果为空，提示语不透露资料存在 | 接口响应、审计记录 |\n| 伪造参数 | 请求里省略或改写知识库编号 | 结果与正常请求相同，仍按服务端权限过滤 | 抓包与响应对照 |\n| 权限撤销 | 把人移出名单后立即再查 | 下一次请求就查不到 | 操作时间与响应时间 |\n| 引用定位 | 抽 20 条回答，逐条打开引用 | 标题、版本、行号或页码都能对上原文 | 抽查表 |\n| 引用真假 | 检查被引片段是否含有句中的数字和结论 | 不一致的句子被标出，不算通过 | 逐句核对表 |\n| 无答案 | 提 10 个资料里没有的问题 | 全部回答没有依据，不编造 | 问答记录 |\n| 版本更新 | 修改资料后立即提问 | 引用指向新版本，旧版本仍可查 | 版本记录 |\n| AI 写入 | 让 AI 提交一处修改 | 停在待审，审核通过前检索不到 | 审核记录 |\n\n以上用例在 V-CSDN 自带的知识库服务上有自动化测试，见 cloud/test/server.test.js。换成其他系统时需要重新执行，不能沿用本站结果。\n\n## 不通过时怎么办\n\n前三条任意一条不通过，先停用受限资料的索引，只保留公开资料，修复后从头重跑。\n`;
+  return <div className="ev9"><h3>权限由谁来保证</h3><p>选一个人和他发出的请求，看 <button className="link" onClick={() => go(SEARCH, 55)}>get_filters</button> 会生成什么过滤条件。</p>
+    <div className="fm9"><label>提问的人<select value={who} onChange={(e) => me(e.target.value)}>{Object.keys(PEOPLE).map((k) => <option key={k}>{k}</option>)}</select></label><label>请求里的知识库编号<select value={ask} onChange={(e) => want(e.target.value)}><option value="none">没有填写（None）</option>{KB.map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></label><label className="ck9"><input type="checkbox" checked={guard} onChange={(e) => fix(e.target.checked)} />服务端先与本人权限取交集</label></div>
+    <div className={"rf9-now" + (leak.length ? " bad" : "")}><div><small>过滤条件</small><b><code>{JSON.stringify(c)}</code></b></div><div><small>能检索到</small><b>{seen.map(([, n]) => n).join("、") || "无"}</b></div><p role="status">{leak.length ? `${who}能读到“${leak.map(([, , t]) => t).join("”“")}”。第 58 行只在参数非空时才加条件，它不知道提问的人是谁。` : guard ? "条件由服务端按身份生成，请求怎么填都越不过去。" : "这次没有越权，但结果取决于请求怎么填。"}</p></div>
+    <h3>相似度正好满分的片段去哪了</h3><p>拖动一个片段的相似度，看<button className="link" onClick={() => go(SEARCH, 327)}>第 327–335 行</button>是否保留它。试试拖到 1.00。</p>
+    <div className="fm9"><label>片段相似度　{sim.toFixed(2)}<input type="range" min="0" max="1" step=".01" value={sim} onChange={(e) => score(+e.target.value)} /></label><label>阈值　{lim.toFixed(2)}<input type="range" min="0.05" max=".9" step=".01" value={lim} onChange={(e) => limit(+e.target.value)} /></label></div>
+    <div className={"rf9-now" + (sim === 1 ? " bad" : "")}><div><small>floor_sim 的结果</small><b>{f.toFixed(2)}</b></div><div><small>这一条</small><b>{kept ? "保留" : "丢弃，并停止读取后面的片段"}</b></div><p role="status">{sim === 1 ? "1.00 乘以 100 再对 100 取余等于 0，完全匹配的片段反而低于阈值，后面的片段也一起被跳过。" : kept ? "" : "低于阈值后执行 break，不再看后面的片段。"}</p></div>
+    <h3>有引用编号就代表有依据吗</h3><p><button className="link" onClick={() => go(CITE, 196)}>insert_citations</button> 在回答写完之后，按相似度给句子补编号。第一轮要求 0.63，找不到就把要求乘 0.8 再试。</p>
+    <div className="fm9"><label>全文最接近的一句与片段的相似度　{cite.toFixed(2)}<input type="range" min=".2" max="1" step=".01" value={cite} onChange={(e) => near(+e.target.value)} /></label></div>
+    <div className={"rf9-now" + (ct.ok && ct.thr < 0.5 ? " bad" : "")}><div><small>依次尝试的要求</small><b>{ct.tried.map((t) => t.toFixed(2)).join(" → ")}</b></div><div><small>结果</small><b>{ct.ok ? "标上引用" : "不标引用"}</b></div><p role="status">{ct.ok && ct.thr < 0.5 ? "要求已经降到 " + ct.thr.toFixed(2) + " 才标上。编号只说明“最像哪一段”，不说明这一段支持这句话。" : ct.ok ? "第一轮就达到要求。仍需核对原文，相似不等于支持。" : "整篇回答都没有引用，验收时应当算作无依据。"}</p></div>
+    <small>三处都按 v0.15.1 源码改写成浏览器里可执行的版本，省略了向量计算。相似度由你拖动给出，不是模型跑出来的。</small>
+    <h3>带走一份验收用例</h3><div className="fm9">{[["org", "单位"], ["roles", "角色"], ["secret", "受限资料"], ["owner", "验收负责人"]].map(([k, t]) => <label key={k}>{t}<input value={o[k]} onChange={(e) => fill({ ...o, [k]: e.target.value })} /></label>)}</div>
+    <div className="e8-tools"><button className="go9" onClick={() => save(o.org + "-知识库验收用例.md", text)}>下载验收用例</button><button onClick={() => keep(text, o.org + " 知识库验收用例", { name: "采购公告与 RAGFlow v0.15.1", url: "https://github.com/infiniflow/ragflow/tree/v0.15.1", license: "Apache-2.0", at: "aiapp.16" }).then(() => say("已存入私人知识库"), () => say("没有保存成功"))}>存入私人知识库</button><a href="#kb-org">用本站知识库试一遍 ›</a><small role="status">{msg}</small></div></div>;
+}

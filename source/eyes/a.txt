@@ -1,0 +1,160 @@
+# web|网页与前端
+ask: 访客来干什么，几秒内要看到什么|有没有必须动起来的地方，动是为了说明什么|内容多久更新一次，谁来更新|慢网速和旧手机要不要照顾|要不要被搜索引擎找到
+arch: 内容为主的站：静态生成（Astro、Next.js 或 Hugo）加 CDN，图片自动压缩，动效只在进入视口时加载。应用为主的站：前端框架加接口层，状态分三类放（服务器数据、界面状态、网址参数）。三维和着色器单独成包，按需加载，并准备一张静态图兜底。
+- Bruno Simon 个人站|https://bruno-simon.com|整个网站是一辆能开的小车，作品摆在路边。浏览变成了玩|Three.js、物理引擎、Blender 建模、资源压缩
+- Stripe 首页|https://stripe.com|流动的渐变配上一看就懂的产品小动画，每一屏只讲一件事|WebGL 着色器、滚动触发、性能预算
+- Linear|https://linear.app|快到没有加载感，键盘能做完所有事|本地优先数据、乐观更新、WebSocket 同步、命令面板
+- Vercel|https://vercel.com|黑白两色撑起整个品牌，排版就是装饰|Next.js、设计变量、边缘缓存
+- Apple 产品页|https://www.apple.com/iphone/|滚动就是播放键，一页讲完一个产品|图片序列、Canvas、滚动进度、响应式图片
+- The Pudding|https://pudding.cool|用数据讲文化话题，每滚一屏都有新发现|D3、Svelte、滚动叙事、数据清洗
+- Bartosz Ciechanowski|https://ciechanow.ski|讲机械表、讲 GPS，每张图都能拖能转，看完真懂|手写 WebGL、数学推导、无框架 JS
+- neal.fun|https://neal.fun|每页满足一个好奇心：太空有多大，深海有多深|Canvas、滚动绘制、轻量状态
+- Josh W. Comeau|https://www.joshwcomeau.com|教 CSS 的文章，每个概念旁边都有能调的小样|MDX、React 组件、弹簧动画
+- Rauno Freiberg|https://rauno.me|把手势、惯性、微动效做成展品|指针事件、弹簧物理、Web Audio
+- Radio Garden|https://radio.garden|转动地球仪，停在哪儿就听哪儿的电台|WebGL 地球、地理索引、音频流
+- Poolsuite|https://poolsuite.net|整站是一台复古电脑，风格从头到尾不出戏|窗口管理、像素字体、播放列表
+- Excalidraw|https://excalidraw.com|手绘感让人敢画，打开就能用，不用注册|Canvas、多人协作、端到端加密、PWA
+- tldraw|https://www.tldraw.com|整个画板能嵌进别的产品|React、状态机、SDK 设计
+- Shadertoy|https://www.shadertoy.com|几十行代码画出一片海，还能看别人怎么写|GLSL、WebGL、在线编译
+- GSAP 案例集|https://gsap.com/showcase/|把滚动叙事做到极致的网站合集|时间线动画、滚动触发、SVG 变形
+- Awwwards|https://www.awwwards.com|每天选一个站，附评委打分，用来练眼睛|动效、排版、WebGL
+- Lusion|https://lusion.co|实时三维、布料、粒子都在网页里跑|WebGL、着色器、GPU 粒子、流式加载
+- Tailwind CSS 官网|https://tailwindcss.com|首页直接演示它怎么改样式，产品自己当广告|组件示例、代码高亮、动画同步
+- CSS Zen Garden|http://www.csszengarden.com|同一份 HTML，几百种样子，讲清内容和样式可以分开|HTML 语义、CSS
+- 维基百科|https://www.wikipedia.org|二十多年不花哨，慢网速照样打开|服务端渲染、多级缓存、渐进增强
+- GOV.UK|https://www.gov.uk|每页只问一件事，许多国家的政府网站都学它的表单|渐进增强、可访问性、设计系统、内容设计
+
+# ui|界面与产品设计
+ask: 用户最常做的那一件事是什么，能不能一步做完|哪些信息可以先藏起来|出错、没数据、数据特别多时长什么样|是陌生人第一次用，还是同一个人每天用|键盘、触屏、单手，哪种为主
+arch: 先写内容和状态，再画线框，最后才上颜色。颜色、字号、间距写成变量，组件只引用变量。组件库分三层：基础（按钮、输入框）、业务（订单行）、页面。每个组件交付时附带空、加载、错误、超长四种状态。
+- Things 3|https://culturedcode.com/things/|留白和动画让人想打开待办清单|原生开发、本地数据库、自建同步
+- Raycast|https://www.raycast.com|一个输入框代替十几个软件|原生 Mac 开发、插件沙箱、模糊搜索
+- Figma|https://www.figma.com|几个人同时在一张画布上改|WebAssembly、WebGL 渲染、实时同步、C++
+- Notion|https://www.notion.com|万物皆块，表格和文档是同一种东西|块数据模型、富文本编辑器、权限树
+- Superhuman|https://superhuman.com|操作几乎没有延迟，边用边教你快捷键|本地缓存、预取、快捷键系统、引导流程
+- Arc|https://arc.net|标签页搬到侧边，过时的自己归档|Chromium、Swift、侧栏同步
+- Obsidian|https://obsidian.md|文件就是本地的 Markdown，插件让它长成任何样子|Electron、Markdown 解析、插件接口、图谱布局
+- Readwise Reader|https://readwise.io/read|读、划线、复习连成一条线|网页解析、全文检索、间隔重复、浏览器扩展
+- Notion Calendar|https://www.notion.com/product/calendar|键盘排日程，时区一眼看清|日历协议、实时同步、虚拟列表
+- Craft|https://www.craft.do|文档随手一写就好看，背后是严格的网格|原生渲染、块编辑器、导出引擎
+- Bear|https://bear.app|标签写在正文里，就完成了分类|自研编辑器、SQLite、云同步
+- Stripe 文档|https://docs.stripe.com|左边讲，右边代码跟着变，还填好你的测试密钥|文档即代码、多语言示例、登录态
+- Wise|https://wise.com|手续费和汇率摊开写，透明本身就是设计|报价计算、多步表单、合规状态机
+- Airbnb|https://www.airbnb.com|先让你看见房子，再问日期和人数|搜索索引、地图联动、图片管线、设计系统
+- Material Design 3|https://m3.material.io|把颜色、形状、动效写成可以计算的规则|设计变量、动态取色、跨平台组件
+- Apple 人机界面指南|https://developer.apple.com/design/human-interface-guidelines|每一条都说清楚为什么|原生控件、可访问性
+- IBM Carbon|https://carbondesignsystem.com|大企业的设计系统，连文案口气都规定了|组件库、设计变量、图标管线
+- Refactoring UI|https://www.refactoringui.com|给程序员讲设计，全靠前后对比|字号体系、间距体系、层级
+- Mobbin|https://mobbin.com|大量真实 App 截图，按流程查|截图采集、标签系统、图片检索
+- Checklist Design|https://www.checklist.design|每个组件该考虑哪些状态，逐项打勾|内容站、清单设计
+- The Component Gallery|https://component.gallery|同一个组件，看几十家怎么做|内容库、分类筛选
+- Family|https://family.co|按钮会长成面板，动画交代了来龙去脉|共享元素过渡、弹簧动画、手势
+- Teenage Engineering|https://teenage.engineering|网页像说明书，和产品是同一种性格|排版、SVG、自研商店
+
+# cli|命令行与效率工具
+ask: 是人敲，还是给脚本调|输出要不要能接到下一个命令|默认行为能不能让九成的人不用看文档|出错时告诉用户下一步做什么了吗
+arch: 单个可执行文件（Go 或 Rust），参数解析、核心逻辑、输出三层分开。检测到输出接的是管道就去掉颜色。配置按“命令行 > 环境变量 > 配置文件 > 默认值”的顺序覆盖。给核心逻辑写测试，给界面写快照测试。
+- ripgrep|https://github.com/BurntSushi/ripgrep|搜代码快到不用等，默认就跳过不该搜的|Rust、有限自动机、并行遍历、忽略规则
+- fzf|https://github.com/junegunn/fzf|任何列表都能变成可搜的菜单|Go、模糊匹配打分、终端重绘、管道
+- lazygit|https://github.com/jesseduffield/lazygit|把 Git 最难的操作变成看得见的面板|Go、终端界面库、子进程
+- tmux|https://github.com/tmux/tmux|断网了，程序还在跑|C、伪终端、客户端服务端、事件循环
+- Neovim|https://neovim.io|编辑器当成平台，界面和内核分开|C、Lua、消息协议、语法树
+- Helix|https://helix-editor.com|先选中再动作，开箱就有补全|Rust、Tree-sitter、LSP
+- starship|https://starship.rs|提示符直接告诉你现在用的是哪个版本|Rust、并行检测、跨 shell
+- zoxide|https://github.com/ajeetdsouza/zoxide|记得你常去哪儿，打两个字母就到|Rust、频率加新近度排序、shell 钩子
+- bat|https://github.com/sharkdp/bat|看文件自带高亮，放进管道又变回普通输出|Rust、语法高亮、终端检测
+- delta|https://github.com/dandavison/delta|差异对比精确到单词|Rust、编辑距离、分页接口
+- jq|https://jqlang.org|给 JSON 造了一门小语言|C、解释器、流式解析
+- FFmpeg|https://ffmpeg.org|一行命令处理几乎所有音视频|C、汇编优化、滤镜图、编解码
+- Pandoc|https://pandoc.org|几十种文档格式互转，中间只过一层语法树|Haskell、解析器、抽象语法树
+- GitHub CLI|https://cli.github.com|不离开终端就能审代码|Go、GraphQL、设备登录
+- Atuin|https://atuin.sh|命令历史能搜、能跨设备、还加密|Rust、SQLite、端到端加密
+- btop|https://github.com/aristocratos/btop|用字符画出好看又清楚的监控面板|C++、终端绘图、系统接口
+- Nushell|https://www.nushell.sh|管道里流动的是表格，不是文字|Rust、类型系统、解析器
+- Zellij|https://zellij.dev|快捷键写在屏幕底下，不用背|Rust、WebAssembly 插件、布局引擎
+- just|https://github.com/casey/just|把项目常用命令写成一份菜单|Rust、解析器、跨平台
+- uv|https://github.com/astral-sh/uv|Python 装包快得多，一个工具管全部|Rust、依赖求解、全局缓存、并行下载
+- Charm|https://charm.land|终端界面也能做得可爱，组件全开源|Go、Elm 架构、样式库
+- Ghostty|https://ghostty.org|终端用显卡画，界面仍是原生的|Zig、GPU 渲染、原生界面
+- HTTPie|https://httpie.io|把 curl 变成人话|Python、语法设计、输出着色
+
+# backend|后端与架构
+ask: 同一个请求来两次会怎样|哪些数据绝对不能错，哪些可以晚一点|十倍流量时先倒的是哪一块|出事以后怎么知道，多久能退回去|这个功能一定要单独拆成一个服务吗
+arch: 先用一个应用加一个 PostgreSQL，内部按业务划模块，模块之间只通过函数接口来往。耗时的事放进队列。写操作带幂等键，重要写入放在一个事务里。日志、指标、链路三样从第一天就有。单个模块真的需要独立扩容或独立发布时，再拆出去。
+- Stripe API|https://docs.stripe.com/api|同一个请求发两遍也只扣一次钱，多年前的版本还能用|幂等键、版本兼容层、数据库事务、限流
+- Supabase|https://supabase.com|把 Postgres 直接变成后端，自带登录和实时推送|PostgreSQL、行级权限、逻辑复制、对象存储
+- PocketBase|https://pocketbase.io|一个可执行文件就是整个后端|Go、内嵌 SQLite、管理界面打包
+- Cloudflare Workers|https://workers.cloudflare.com|代码跑在离用户最近的机房|V8 隔离、边缘网络、键值存储
+- Fly.io|https://fly.io|把应用开到用户所在的城市|微型虚拟机、Anycast、WireGuard
+- Temporal|https://temporal.io|流程跑到一半断电，回来接着跑|事件溯源、持久化队列、确定性重放
+- Apache Kafka|https://kafka.apache.org|把一切变化写成一条能回放的日志|分区日志、副本复制、顺序写盘
+- NATS|https://nats.io|很小的消息系统，几行配置就够|Go、发布订阅、集群路由
+- Redis|https://redis.io|数据全在内存，命令简单到能背下来|事件循环、压缩数据结构、持久化日志
+- nginx|https://nginx.org|用很少的内存扛住很多连接|事件驱动、多进程、零拷贝
+- Caddy|https://caddyserver.com|写一行域名，证书自动办好、自动续|Go、ACME 协议、配置热更新
+- Envoy|https://www.envoyproxy.io|把重试、熔断、监控从业务代码里拿出来|C++、服务网格、动态配置
+- tRPC|https://trpc.io|改了后端，前端立刻报错|TypeScript 类型推导、单仓库
+- Convex|https://www.convex.dev|查询写成函数，数据变了页面自己更新|响应式数据库、事务日志、依赖追踪
+- Sentry|https://sentry.io|同一个错误归成一条，还告诉你哪次改动引起的|错误指纹、源码映射、列式存储
+- PostHog|https://posthog.com|分析、录屏、功能开关一套全包，公司手册也公开|事件管线、ClickHouse、功能开关
+- Plausible|https://plausible.io|不用 Cookie 的统计，一页看完所有数据|Elixir、ClickHouse、去标识哈希
+- Cal.com|https://cal.com|约时间这件小事，做到可以自己部署|Next.js、日历接口、时区计算、Webhook
+- Discord 存消息|https://discord.com/blog/how-discord-stores-trillions-of-messages|几万亿条消息怎么存、怎么搬家，写得很细|分片、ScyllaDB、Rust 数据服务、请求合并
+- Shopify 工程博客|https://shopify.engineering|大单体没有拆散，而是在内部划清边界|Ruby on Rails、模块边界、分库
+- Kamal|https://kamal-deploy.org|一条命令把应用发到自己的服务器，不用 K8s|Docker、SSH、反向代理切换
+- Kubernetes|https://kubernetes.io|你写想要什么样，它负责一直保持那样|声明式接口、控制循环、etcd、调度器
+- Django Admin|https://www.djangoproject.com|定义好数据，后台管理界面就有了|ORM、元编程、权限
+- FastAPI|https://fastapi.tiangolo.com|写好类型，文档和校验自动生成|类型注解、OpenAPI、异步
+
+# db|数据库与数据产品
+ask: 读多还是写多|最常问的三个问题是什么，每个能容忍多慢|哪些数据删了就再也找不回来|数据多大，一年后多大
+arch: 业务数据放 PostgreSQL，先把约束和索引建对。分析另存一份列式数据（DuckDB 或 ClickHouse），用定时任务同步。处理步骤写成有依赖关系的脚本，每一步带数据测试。看板只读分析库，不直接打业务库。
+- PostgreSQL|https://www.postgresql.org|三十年还在变强，装个扩展就长出新本事|C、多版本并发、查询优化器、预写日志
+- SQLite|https://www.sqlite.org|整个数据库是一个文件，测试代码远多于源码|C、B 树、单文件格式、分支测试
+- DuckDB|https://duckdb.org|笔记本上就能分析几千万行|C++、列存、向量化执行
+- ClickHouse|https://clickhouse.com|几十亿行也能边查边看|列存、稀疏索引、向量化、分布式表
+- TigerBeetle|https://tigerbeetle.com|只做记账这一件事，把出错的可能逐个排除|Zig、共识协议、确定性模拟测试
+- CockroachDB|https://www.cockroachlabs.com|挂一个机房，数据照样能写|Raft、分布式事务、混合时钟
+- FoundationDB|https://www.foundationdb.org|先写了一个模拟器，再写数据库|确定性模拟、有序键值、分层设计
+- Neon|https://neon.com|数据库像代码一样开分支|存算分离、写时复制、页面服务器
+- Litestream|https://litestream.io|SQLite 的改动不停备份到对象存储|Go、日志复制、S3
+- Datasette|https://datasette.io|把一个数据文件变成能查能分享的网站|Python、SQLite、插件、JSON 接口
+- Metabase|https://www.metabase.com|不会 SQL 的人也能自己查数|查询构造器、权限、缓存
+- Apache Superset|https://superset.apache.org|功能齐全的开源看板|Python、多引擎适配、图表插件
+- Grafana|https://grafana.com|不管数据在哪儿，都画到同一块屏上|插件化数据源、时间序列、告警
+- dbt|https://www.getdbt.com|把数据处理当代码管，有测试有依赖图|SQL 模板、有向图、增量构建
+- Materialize|https://materialize.com|查询写一次，结果一直是新的|增量计算、流处理、Rust
+- Qdrant|https://qdrant.tech|找“意思相近”的东西，还能加条件过滤|Rust、近邻图、量化压缩
+- pgvector|https://github.com/pgvector/pgvector|给老数据库加上向量搜索，不用搬家|C 扩展、近似索引
+- Meilisearch|https://www.meilisearch.com|打错字也搜得到，边输边出|Rust、倒排索引、编辑距离
+- Elasticsearch|https://www.elastic.co/elasticsearch|日志、商品、文章都能搜，还能统计|Lucene、分片副本、倒排索引
+- Observable|https://observablehq.com|单元格像表格，一处改处处变|响应式运行时、D3、浏览器执行
+- Airtable|https://www.airtable.com|长得像表格，其实是数据库|关系模型、实时协作、公式引擎、视图
+- Evidence|https://evidence.dev|用 Markdown 加 SQL 写报表|静态生成、DuckDB、组件库
+
+# sys|系统与底层
+ask: 真的需要自己写这一层吗|慢在计算、内存还是等待|崩溃时能留下什么线索|能不能先写一个小得多的版本
+arch: 核心写成没有输入输出的纯库，外面套一层薄薄的壳处理文件和网络。内存归谁管写在接口上。用模糊测试喂随机输入，用性能分析器找热点，优化前后都留数字。
+- Linux 内核|https://www.kernel.org|几千人改同一份代码，三十多年没乱|C、补丁评审、子系统维护人、自动测试
+- Git|https://git-scm.com|内容就是名字，历史悄悄改不了|哈希对象库、有向无环图、打包压缩
+- LLVM|https://llvm.org|编译器拆成积木，新语言接上就能用|C++、中间表示、优化遍、代码生成
+- Zig|https://ziglang.org|能直接当 C 编译器用，交叉编译一条命令|编译期执行、自举编译器
+- Bun|https://bun.com|运行、打包、测试、装包塞进一个程序|Zig、JavaScriptCore、系统调用优化
+- Compiler Explorer|https://godbolt.org|左边写代码，右边看汇编，颜色一一对应|编译器沙箱、汇编解析、网页编辑器
+- rr|https://rr-project.org|把崩溃录下来，倒着调试|ptrace、性能计数器、确定性重放
+- QEMU|https://www.qemu.org|在一种芯片上跑另一种芯片的系统|动态二进制翻译、设备模拟
+- Firecracker|https://firecracker-microvm.github.io|虚拟机一眨眼就启动|Rust、KVM、极简设备模型
+- eBPF|https://ebpf.io|不改内核，就能给内核装上探针|验证器、即时编译、映射表
+- WebAssembly|https://webassembly.org|浏览器里跑接近原生速度的 C++|栈式字节码、沙箱、流式编译
+- V8|https://v8.dev|边跑边猜类型，猜对了就提速|隐藏类、分层编译、分代回收
+- Chromium|https://www.chromium.org|一个标签崩了，别的不受影响|多进程、沙箱、合成器线程
+- Wine|https://www.winehq.org|不装 Windows 也能跑 Windows 程序|接口重写、加载器、图形转译
+- seL4|https://sel4.systems|用数学证明内核里没有某些错误|微内核、形式化验证、能力权限
+- xv6|https://github.com/mit-pdos/xv6-riscv|教学操作系统，几千行能读完|C、RISC-V、页表、进程切换
+- DOOM 源码|https://github.com/id-Software/DOOM|1993 年的电脑跑出三维感，靠的是少算|C、空间二分、定点数
+- Dear ImGui|https://github.com/ocornut/imgui|每帧重画界面，写调试工具特别快|C++、即时模式、顶点缓冲
+- raylib|https://www.raylib.com|学 C 的第一个小游戏，一页代码就够|C、OpenGL 封装、示例驱动
+- stb|https://github.com/nothings/stb|一个头文件就是一个库，拖进来就能用|C、单文件库、无依赖
+- Tracy|https://github.com/wolfpld/tracy|性能分析细到纳秒，画面像心电图|C++、无锁队列、远程采集
+- Nand2Tetris|https://www.nand2tetris.org|从与非门一路造到俄罗斯方块|硬件描述、汇编器、编译器、虚拟机
+- Crafting Interpreters|https://craftinginterpreters.com|一本书手写两个解释器，插图全是手绘|Java、C、字节码、垃圾回收

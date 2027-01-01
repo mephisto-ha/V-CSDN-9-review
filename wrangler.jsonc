@@ -1,0 +1,18 @@
+{
+  // Cloudflare 部署配置。步骤见 cloud/README.md
+  "$schema": "cloud/node_modules/wrangler/config-schema.json",
+  "name": "v-csdn",
+  "main": "cloud/src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*", "/mcp"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "v-csdn", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "cloud/migrations" }
+  ],
+  "vars": {
+    "REGISTER": "open",
+    "AI_BASE": "",
+    "AI_MODEL": "",
+    "AI_DAILY": "50"
+  },
+  "observability": { "enabled": true }
+}

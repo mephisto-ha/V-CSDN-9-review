@@ -1,0 +1,223 @@
+{
+ "at": "2027-01-01",
+ "old": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4",
+  "rows": [
+   {
+    "key": "np.trapz",
+    "goal": "梯形积分",
+    "code": "np.trapz([1, 2, 3])",
+    "ok": true,
+    "type": "numpy.float64",
+    "value": "4.0",
+    "warn": []
+   },
+   {
+    "key": "np.product",
+    "goal": "连乘",
+    "code": "np.product([2, 3, 4])",
+    "ok": true,
+    "type": "numpy.int64",
+    "value": "24",
+    "warn": [
+     "DeprecationWarning"
+    ]
+   },
+   {
+    "key": "np.float_",
+    "goal": "类型别名",
+    "code": "np.float_(1.5)",
+    "ok": true,
+    "type": "numpy.float64",
+    "value": "1.5",
+    "warn": []
+   },
+   {
+    "key": "float32 加 Python 小数",
+    "goal": "单精度数加 3.1",
+    "code": "np.float32(3) + 3.1",
+    "ok": true,
+    "type": "numpy.float64",
+    "value": "6.1",
+    "warn": []
+   },
+   {
+    "key": "uint8 加 200",
+    "goal": "图像像素加亮",
+    "code": "np.uint8(100) + 200",
+    "ok": true,
+    "type": "numpy.int64",
+    "value": "300",
+    "warn": []
+   },
+   {
+    "key": "np.array(copy=False)",
+    "goal": "避免复制",
+    "code": "np.array([1, 2], copy=False)",
+    "ok": true,
+    "type": "numpy.ndarray",
+    "value": "array([1, 2])",
+    "warn": []
+   },
+   {
+    "key": "链式赋值",
+    "goal": "改掉表里第一个值",
+    "code": "df = pd.DataFrame({'price': [10, 20]})\ndf['price'][0] = 99\ndf['price'].tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[99, 20]",
+    "warn": []
+   },
+   {
+    "key": "取列后修改",
+    "goal": "改副本会不会影响原表",
+    "code": "df = pd.DataFrame({'price': [10, 20]})\ns = df['price']\ns.iloc[0] = 99\ndf['price'].tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[99, 20]",
+    "warn": []
+   },
+   {
+    "key": "字符串列类型",
+    "goal": "判断是不是文本列",
+    "code": "str(pd.Series(['a', 'b']).dtype)",
+    "ok": true,
+    "type": "builtins.str",
+    "value": "'object'",
+    "warn": []
+   },
+   {
+    "key": "DataFrame.applymap",
+    "goal": "逐格处理",
+    "code": "pd.DataFrame({'a': [1, 2]}).applymap(lambda x: x * 2)['a'].tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[2, 4]",
+    "warn": [
+     "FutureWarning"
+    ]
+   },
+   {
+    "key": "按月重采样 'M'",
+    "goal": "按月汇总",
+    "code": "pd.Series([1, 2], index=pd.to_datetime(['2026-01-05', '2026-02-05'])).resample('M').sum().tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[1, 2]",
+    "warn": []
+   }
+  ]
+ },
+ "new": {
+  "python": "3.12.3",
+  "numpy": "2.6.0",
+  "pandas": "3.1.2",
+  "rows": [
+   {
+    "key": "np.trapz",
+    "goal": "梯形积分",
+    "code": "np.trapz([1, 2, 3])",
+    "ok": false,
+    "type": "AttributeError",
+    "value": "module 'numpy' has no attribute 'trapz'",
+    "warn": []
+   },
+   {
+    "key": "np.product",
+    "goal": "连乘",
+    "code": "np.product([2, 3, 4])",
+    "ok": false,
+    "type": "AttributeError",
+    "value": "module 'numpy' has no attribute 'product'",
+    "warn": []
+   },
+   {
+    "key": "np.float_",
+    "goal": "类型别名",
+    "code": "np.float_(1.5)",
+    "ok": false,
+    "type": "AttributeError",
+    "value": "`np.float_` was removed in the NumPy 2.0 release. Use `np.float64` instead.",
+    "warn": []
+   },
+   {
+    "key": "float32 加 Python 小数",
+    "goal": "单精度数加 3.1",
+    "code": "np.float32(3) + 3.1",
+    "ok": true,
+    "type": "numpy.float32",
+    "value": "np.float32(6.1)",
+    "warn": []
+   },
+   {
+    "key": "uint8 加 200",
+    "goal": "图像像素加亮",
+    "code": "np.uint8(100) + 200",
+    "ok": true,
+    "type": "numpy.uint8",
+    "value": "np.uint8(44)",
+    "warn": [
+     "RuntimeWarning"
+    ]
+   },
+   {
+    "key": "np.array(copy=False)",
+    "goal": "避免复制",
+    "code": "np.array([1, 2], copy=False)",
+    "ok": false,
+    "type": "ValueError",
+    "value": "Unable to avoid copy while creating an array as requested.",
+    "warn": []
+   },
+   {
+    "key": "链式赋值",
+    "goal": "改掉表里第一个值",
+    "code": "df = pd.DataFrame({'price': [10, 20]})\ndf['price'][0] = 99\ndf['price'].tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[10, 20]",
+    "warn": [
+     "ChainedAssignmentError"
+    ]
+   },
+   {
+    "key": "取列后修改",
+    "goal": "改副本会不会影响原表",
+    "code": "df = pd.DataFrame({'price': [10, 20]})\ns = df['price']\ns.iloc[0] = 99\ndf['price'].tolist()",
+    "ok": true,
+    "type": "builtins.list",
+    "value": "[10, 20]",
+    "warn": []
+   },
+   {
+    "key": "字符串列类型",
+    "goal": "判断是不是文本列",
+    "code": "str(pd.Series(['a', 'b']).dtype)",
+    "ok": true,
+    "type": "builtins.str",
+    "value": "'str'",
+    "warn": []
+   },
+   {
+    "key": "DataFrame.applymap",
+    "goal": "逐格处理",
+    "code": "pd.DataFrame({'a': [1, 2]}).applymap(lambda x: x * 2)['a'].tolist()",
+    "ok": false,
+    "type": "AttributeError",
+    "value": "'DataFrame' object has no attribute 'applymap'",
+    "warn": []
+   },
+   {
+    "key": "按月重采样 'M'",
+    "goal": "按月汇总",
+    "code": "pd.Series([1, 2], index=pd.to_datetime(['2026-01-05', '2026-02-05'])).resample('M').sum().tolist()",
+    "ok": false,
+    "type": "ValueError",
+    "value": "Invalid frequency: M. Failed to parse with error message: ValueError(\"'M' is no longer supported for offsets. Please use 'ME' instead.\")",
+    "warn": []
+   }
+  ]
+ }
+}
